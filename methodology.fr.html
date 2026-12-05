@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var k='wwp-lang',g=function(){try{var v=localStorage.getItem(k);if(v)return v}catch(x){}var m=document.cookie.match(/(?:^|; )wwp-lang=(en|fr)(?:;|$)/);return m?m[1]:null},p=function(v){try{localStorage.setItem(k,v);return}catch(x){}document.cookie=k+'='+v+';path='+new URL("./",location.href).pathname+';max-age=31536000;samesite=lax'+(location.protocol=='https:'?';secure':'')},s=g();if(s===null){if(/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|embedly|preview|lighthouse|headless/i.test(navigator.userAgent||''))throw 0;s=/^fr(-|$)/i.test(navigator.language||'')?'fr':'en';p(s)}var w={"en":"methodology.html"}[s];if(w){document.documentElement.style.visibility='hidden';location.replace(w+location.search+location.hash)}document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a.lang');if(a)p(a.getAttribute('hreflang'))})}catch(x){}</script>
+<title>Méthodologie · Worldwide Politics Promise Tracker</title>
+<meta name="description" content="Un suivi mondial des promesses politiques et des engagements internationaux, et de leur respect.">
+<link rel="alternate" hreflang="en" href="https://protagneptune.github.io/WorldwidePolitics/methodology.html">
+<link rel="alternate" hreflang="fr" href="https://protagneptune.github.io/WorldwidePolitics/methodology.fr.html">
+<link rel="alternate" hreflang="x-default" href="https://protagneptune.github.io/WorldwidePolitics/methodology.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./ServiceWorker.js', { scope: './' }); }</script>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="index.fr.html">Worldwide Politics Promise Tracker</a>
+<nav><a href="index.fr.html">Vue d&#x27;ensemble</a><a href="countries.fr.html">Pays</a><a href="governments.fr.html">Gouvernements</a><a href="regions.fr.html">Régions</a><a href="organisations.fr.html">Organisations</a><a href="parties.fr.html">Partis</a><a href="politicians.fr.html">Politiques</a><a href="methodology.fr.html" aria-current="page">Méthodologie</a><a href="about.fr.html">À propos</a><a class="lang" href="methodology.html" hreflang="en" lang="en">English</a></nav></header>
+<main>
+<div class="md"><h1>Méthodologie</h1>
+<p>Cette page explique ce que le site enregistre et comment il calcule les scores. Chaque changement de ces règles est proposé et vérifié en public, comme un changement des données. Ainsi, les règles restent publiques, et leur historique reste visible.</p>
+<h2 id="1"><a class="anchor" href="#1">1. Acteurs</a></h2>
+<p>Une promesse appartient toujours à un seul acteur. Il existe six types d'acteurs.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Ce que c'est</th>
+<th>D'où viennent en général ses promesses</th>
+<th>À qui revient le score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>state</code></td>
+<td>Le pays lui-même</td>
+<td>Traités, déclarations et engagements internationaux, plans nationaux (voir plus bas)</td>
+<td>Au pays, pour tous ses gouvernements</td>
+</tr>
+<tr>
+<td><code>government</code></td>
+<td>La période au pouvoir d'un chef de gouvernement</td>
+<td>Accord de coalition, programme de gouvernement, déclaration de politique générale</td>
+<td>À ce gouvernement seulement</td>
+</tr>
+<tr>
+<td><code>subnational</code></td>
+<td>Un gouvernement en dessous du niveau national : un État des États-Unis, une province, un Land allemand, une région… (<code>subdivision</code>)</td>
+<td>Lois avec des cibles, programme de son gouvernement, engagements officiels</td>
+<td>À ce gouvernement, jamais à son pays</td>
+</tr>
+<tr>
+<td><code>organisation</code></td>
+<td>Une organisation publique qui agit comme un tout. Elle peut être internationale, par exemple l'UE (<code>int/org-eu</code>) ou l'OMS (<code>int/org-who</code>), ou nationale, par exemple une banque centrale (<code>us/org-federal-reserve</code>). Les ONG et les fondations qui agissent dans plusieurs pays sont aussi incluses, avec des règles plus strictes (section 1.7)</td>
+<td>Décisions de ses organes de direction, ses stratégies et programmes de travail, engagements publics de son dirigeant</td>
+<td>À l'organisation</td>
+</tr>
+<tr>
+<td><code>party</code></td>
+<td>Un parti ou une alliance électorale (<code>party_kind</code>)</td>
+<td>Programme électoral, plateforme</td>
+<td>Au parti, d'une élection à l'autre</td>
+</tr>
+<tr>
+<td><code>person</code></td>
+<td>Un ou une responsable politique</td>
+<td>Programme de campagne, discours, débats, entretiens</td>
+<td>À la personne, dans toutes ses fonctions</td>
+</tr>
+</tbody>
+</table>
+<p>Le site présente toujours les types d'acteurs dans cet ordre. L'ordre suit l'<strong>autorité formelle sur les personnes</strong>, c'est-à-dire ce que chaque type peut légalement imposer aux personnes :</p>
+<ul>
+<li>Les pays sont souverains. Ils font et appliquent les lois, lèvent des impôts, signent des traités et ont des armées.</li>
+<li>Les gouvernements exercent les pouvoirs d'un pays pendant un mandat.</li>
+<li>Les régions font des lois et lèvent des impôts sur leur propre territoire.</li>
+<li>Les organisations ont les pouvoirs que leurs membres leur ont donnés ou, pour les organisations nationales, qu'une loi leur a donnés.</li>
+<li>Les partis cherchent à gagner le pouvoir par les élections.</li>
+<li>Les responsables politiques n'ont de pouvoir que par leur fonction.</li>
+<li>Les organisations non gouvernementales (ONG) et les fondations figurent avec les organisations, mais elles n'ont aucun pouvoir public. Elles agissent avec leur propre argent, leur personnel et leur voix.</li>
+</ul>
+<p><strong>Les noms.</strong> Les pages en anglais présentent chaque pays sous son <strong>nom anglais courant</strong>. Ce nom vient du CLDR d'Unicode, la liste de noms qu'utilisent les téléphones et les navigateurs (par exemple <em>United States</em> ou <em>South Korea</em>). Le <strong>nom officiel de l'ONU</strong> vient de la liste M49 de l'ONU (par exemple <em>United States of America</em> ou <em>Republic of Korea</em>). Le site le garde dans <code>official_name</code> et l'affiche sur la page du pays. Le script d'import de la Convention-cadre des Nations unies sur les changements climatiques (CCNUCC) tient les deux noms à jour. Donc aucun agent ne choisit jamais le nom d'un pays.</p>
+<p>Il existe deux exceptions au nom principal du CLDR :</p>
+<ul>
+<li>Quand le CLDR abrège un nom (<em>St. Lucia</em>, <em>Trinidad &amp; Tobago</em>), le site utilise le nom de l'ONU, qui l'écrit en entier.</li>
+<li>Pour la Palestine, les deux Congo et le Myanmar, le site utilise l'autre forme que donne le CLDR : <em>Palestine</em>, <em>Congo (DRC)</em>, <em>Congo (Republic)</em> et <em>Myanmar</em>.</li>
+</ul>
+<p>Les organisations ont leur nom officiel complet. Si elles ont un sigle que beaucoup de gens utilisent, il suit entre parenthèses (par exemple <em>World Health Organization (WHO)</em>). Les personnes, les gouvernements et les régions ont le nom courant en anglais. Si leur nom local est différent, il est aussi affiché. Les filtres du site cherchent aussi dans les noms officiels et les autres noms (<code>aliases</code>) : noms courts, noms courants et anciens noms.</p>
+<p><strong>Les pages en français</strong> donnent le nom français courant de chaque pays et son nom officiel de l'ONU en français. Ces noms viennent des versions françaises des mêmes listes. Les mêmes exceptions s'appliquent. Pour la Palestine et les deux Congo, le site utilise les autres formes du CLDR : <em>Palestine</em>, <em>Congo (RDC)</em> et <em>République du Congo</em>. Pour le Myanmar, le site utilise le nom de l'ONU, car le CLDR ne donne pas d'autre forme en français. Le même import les tient à jour. Les autres acteurs ont leur nom français quand il en existe un, par exemple OTAN pour NATO (section 4.4).</p>
+<p><strong>Les noms d'origine.</strong> Chaque page affiche aussi les noms de chaque acteur dans ses propres langues et écritures, sous son nom : 中国, 日本, Қазақстан, الإمارات العربية المتحدة. Pour un pays, le site prend ses noms du CLDR dans ses langues nationales. Ce sont les langues que sa constitution ou ses lois rendent officielles ou langues d'État pour tout le pays. Quand plusieurs langues ont le même statut, chacune a son nom, dans l'ordre de la constitution, par exemple <em>Schweiz · Suisse · Svizzera · Svizra</em>. Parfois, la constitution nomme une langue d'État et donne un statut plus faible à une autre. Alors seule la langue d'État compte, par exemple le kazakh au Kazakhstan. Une langue que la constitution appelle langue nationale, mais pas langue officielle, ne compte pas, par exemple le wolof au Sénégal. Quand aucune loi ne nomme de langue officielle, le site prend les langues de travail de l'État, par exemple en Érythrée. Il les prend aussi quand le CLDR n'a pas de nom dans les langues officielles les plus parlées, par exemple le français au Burkina Faso, où les langues nationales sont officielles mais où le CLDR n'a pas de nom en mooré ni en dioula. Cinq choix sont des choix du site. La Bosnie-Herzégovine a son nom en alphabet latin, et la Serbie en alphabet cyrillique, comme le dit sa constitution. Les versions de la constitution belge ne donnent pas les langues dans le même ordre, donc le site a choisi cet ordre : <em>Belgique · Belgien · België</em>. Le Niger a son nom en haoussa, sa seule langue nationale, même si sa charte ne nomme aucune langue officielle : le français et l'anglais n'y sont que des langues de travail. Les noms en tifinagh de l'Algérie et du Maroc sont romanisés dans l'alphabet latin du tamazight, lettre par lettre, car aucun système standard ne couvre le tifinagh. Un même nom dans deux langues n'est affiché qu'une fois, et une langue dans laquelle le CLDR n'a pas de nom est laissée de côté. Le même import tient ces noms à jour. Pour les autres acteurs, ils viennent d'une source officielle. Un nom écrit dans une autre écriture que l'alphabet latin a aussi une romanisation, pour que tout le monde puisse le lire. Elle suit un système standard : le pinyin pour le chinois, le système Hepburn pour le japonais et la romanisation révisée pour le coréen. Pour les autres langues, elle suit le système que l'ONU recommande, s'il en existe un qui est en usage. Pour l'arabe, le système de l'ONU compte comme en usage, car l'ONU l'utilise pour les noms de pays. Sinon, elle suit un système national précis ou le système BGN/PCGN, ou l'ISO 15919 pour les écritures d'Asie du Sud. Chaque romanisation indique son système. Le site n'affiche une romanisation qu'une fois qu'un second agent l'a vérifiée.</p>
+<p>Chaque acteur a un <strong>score de confiance</strong>, sur toutes ses promesses (section 6). Les pays, les organisations internationales, et les ONG et fondations (section 1.7) ont aussi un <strong>score international</strong>, sur leurs seuls engagements internationaux. C'est ce score qui compare les pays sur la même base. <strong>Les scores d'un pays sont mesurés au niveau <code>state</code>,</strong> dont hérite chaque gouvernement de ce pays. Le score de confiance d'une personne, d'un parti, d'un gouvernement ou d'une organisation décrit cet acteur, pas son pays.</p>
+<p>Une organisation peut être elle-même partie à un accord international. Par exemple, l'UE est partie à l'accord de Paris. Elle présente une seule CDN commune (un plan climat national dans le cadre de cet accord) pour elle-même et ses États membres. Ces engagements appartiennent à l'organisation. Le droit de l'UE fixe aussi des cibles pour chaque État membre. Par exemple, le règlement sur la répartition de l'effort fixe des cibles nationales pour 2030. Le site les enregistre comme des promesses <code>legal_target</code> de chaque État. Elles comptent dans le score de confiance de cet État, mais pas dans son score international.</p>
+<p>Les promesses d'une organisation sont distinctes des promesses de ses membres. Un engagement pris au niveau de l'UE appartient à <code>int/org-eu</code>. Un engagement bilatéral de la France appartient à <code>fr/state</code> ou à un gouvernement français. Les identifiants des organisations internationales commencent par <code>int/</code>, et les identifiants de leurs promesses commencent par <code>int-</code>. Une organisation nationale a un identifiant dans le dossier de son pays (<code>&lt;country&gt;/org-&lt;slug&gt;</code>), et les identifiants de ses promesses commencent par le code du pays.</p>
+<h3 id="1.1"><a class="anchor" href="#1.1">1.1. Gouvernements sous le niveau national</a></h3>
+<p>Les gouvernements en dessous du niveau national sont des acteurs <code>subnational</code>. Il peut s'agir des États des États-Unis, de l'Inde ou du Brésil, ou des provinces du Canada ou de la Chine. Les Länder allemands et les régions françaises en sont aussi des exemples. Chacun a l'identifiant <code>&lt;country&gt;/sub-&lt;name&gt;</code>, sa <code>subdivision</code> et, s'il existe, son code ISO 3166-2.</p>
+<p>Leurs promesses sont ce qu'ils s'engagent à faire <strong>en tant que gouvernements</strong> :</p>
+<ul>
+<li>les cibles avec une échéance dans leurs propres lois (<code>legal_target</code>), par exemple une cible de neutralité carbone pour un État ;</li>
+<li>le programme de leur exécutif (<code>government_programme</code>) ;</li>
+<li>les engagements officiels que prend pour eux leur dirigeant, par exemple un gouverneur ou un premier ministre de province (<code>official_statement</code>). Cela comprend les engagements pris en rejoignant un réseau volontaire de régions.</li>
+</ul>
+<p>Ils ne peuvent pas prendre d'engagements internationaux. C'est leur pays qui les prend. Les promesses de campagne d'un gouverneur ou d'un premier ministre de province appartiennent à cette personne, comme acteur <code>person</code>.</p>
+<p>Leurs promesses comptent dans leur propre <strong>score de confiance</strong>, qui n'est comparé qu'avec celui des autres gouvernements sous le niveau national. Leurs promesses <strong>ne comptent jamais dans les scores de leur pays</strong>.</p>
+<h3 id="1.2"><a class="anchor" href="#1.2">1.2. Organisations internationales</a></h3>
+<p>Le site couvre les <strong>organisations publiques internationales</strong>. Ce sont des organisations qui agissent dans plusieurs pays et qui ont une partie publique que le site peut suivre. Une organisation est incluse si des sources officielles montrent qu'<strong>au moins une</strong> de ces conditions est vraie :</p>
+<ol>
+<li>des États l'ont créée, par un traité ou un accord ;</li>
+<li>le droit international lui donne un mandat ;</li>
+<li>des gouvernements siègent dans son organe de direction ;</li>
+<li>des gouvernements apportent la plus grande partie de son financement.</li>
+</ol>
+<p>Chacune a un <code>org_kind</code> :</p>
+<ul>
+<li><code>intergovernmental</code> : créée par des États, comme l'ONU et ses agences (UNICEF, HCR, PAM…), l'OMS, le Groupe de la Banque mondiale, le FMI et l'OTAN ;</li>
+<li><code>supranational</code> : une union d'États qui exerce des pouvoirs donnés par ses membres, et qui est partie à des accords internationaux à côté des États. Aujourd'hui, seule l'Union européenne en est une. Par exemple, elle est partie à l'accord de Paris et membre de l'OMC ;</li>
+<li><code>humanitarian</code> : les organismes humanitaires internationaux qui ont un mandat en droit international. Par exemple, le Comité international de la Croix-Rouge (CICR) et la Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge (FICR) ;</li>
+<li><code>partnership</code> : les partenariats entre organismes publics et privés, avec des gouvernements dans leur organe de direction. Par exemple, le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme, et Gavi, l'Alliance du Vaccin.</li>
+</ul>
+<p>Les organisations privées qui ne remplissent aucune des quatre conditions ne sont pas des organisations publiques. Les entreprises non plus. Une entreprise que l'État possède ou contrôle peut être suivie comme organisation nationale (section 1.3). Les associations, les ONG et les fondations que des personnes privées dirigent et financent relèvent de règles à part, plus strictes (section 1.7).</p>
+<p>Les promesses d'une organisation sont les engagements qu'elle prend <strong>en tant qu'institution</strong> :</p>
+<ul>
+<li>les cibles d'une stratégie, d'un programme de travail ou d'un plan que son organe de direction a adopté (<code>kind: organisation_programme</code>). Par exemple, le programme général de travail de l'OMS, que l'Assemblée mondiale de la santé adopte ;</li>
+<li>les engagements que son dirigeant prend en public pour elle (<code>official_statement</code>) ;</li>
+<li>ses <strong>engagements internationaux</strong> (<code>international_commitment</code>) : ce qu'elle promet à d'autres parties, comme le font les pays. Ce sont les accords auxquels elle est partie, et les engagements qu'elle annonce lors d'une conférence ou d'un sommet international. Par exemple, les engagements de financement climatique de la Banque mondiale à la COP28.</li>
+</ul>
+<p>Ce que ses États membres promettent par son intermédiaire appartient à chaque État. Par exemple, les contributions lors d'une conférence d'annonce de contributions, ou les cibles nationales dans un cadre de l'ONU. Il en va de même pour les conditions liées à ses prêts ou à son aide : ce sont des engagements du pays qui les reçoit. Beaucoup de cibles d'une organisation dépendent de l'argent et de l'action de ses membres. Quand une organisation ne pouvait pas atteindre une cible seule, le champ <code>power_to_deliver</code> de la promesse le dit, comme pour tout acteur (section 2.1).</p>
+<p>Toutes les promesses d'une organisation comptent dans son <strong>score de confiance</strong>, avec les mêmes règles que les autres scores (section 6). Les organisations sont présentées à part des pays, et leurs scores ne sont jamais mélangés.</p>
+<h3 id="1.3"><a class="anchor" href="#1.3">1.3. Organisations publiques nationales</a></h3>
+<p>Le site couvre aussi les <strong>organisations publiques d'un pays</strong> qui agissent en leur propre nom. Elles ont leur propre mandat et publient leurs propres cibles. Des sources officielles doivent montrer deux choses. D'abord, l'organisation a été <strong>créée par la loi, ou l'État la possède ou la contrôle</strong>. Ensuite, elle <strong>fixe ses propres cibles</strong>. Chacune a un identifiant dans le dossier de son pays (<code>&lt;country&gt;/org-&lt;slug&gt;</code>) et un <code>org_kind</code> :</p>
+<ul>
+<li><code>central_bank</code> : la banque centrale d'un pays, comme la Réserve fédérale des États-Unis ou la Banque d'Angleterre. La Banque centrale européenne sert plusieurs pays. Si le site la suit, c'est comme organisation internationale ;</li>
+<li><code>public_agency</code> : une agence, une autorité indépendante ou un autre organisme public créé par la loi. Par exemple, l'ADEME en France ou l'Agence de protection de l'environnement des États-Unis ;</li>
+<li><code>public_company</code> : une entreprise que l'État possède ou contrôle, comme EDF ou la SNCF en France.</li>
+</ul>
+<p><strong>À qui appartient la promesse.</strong> Quand le gouvernement fixe une cible et que l'organisation la met en œuvre, la cible appartient au gouvernement. Si la cible est inscrite dans la loi, elle appartient au pays. Seules les cibles que l'organisation fixe elle-même lui appartiennent :</p>
+<ul>
+<li>les cibles des plans et des stratégies que son conseil ou son organe de direction a adoptés (<code>organisation_programme</code>) ;</li>
+<li>les engagements que son dirigeant prend en public pour elle (<code>official_statement</code>).</li>
+</ul>
+<p>La cible d'inflation d'une banque centrale lui appartient quand la banque elle-même la fixe ou l'annonce. Les organisations nationales ne peuvent pas être parties à des accords internationaux, donc elles n'ont pas de promesses <code>international_commitment</code>.</p>
+<p>Les promesses d'une organisation nationale ne comptent jamais dans les scores de son pays. Son propre score de confiance figure sur la page Organisations, où il est comparé avec celui des autres organisations. Les entreprises privées et les syndicats ne sont pas inclus, même quand ils travaillent avec des organismes publics. Le site enregistre des promesses publiques. Les ONG et les fondations qui agissent dans plusieurs pays ne sont couvertes que par les règles plus strictes de la section 1.7.</p>
+<p>Chaque organisation internationale a aussi un <strong>score international</strong> dès qu'elle a assez d'engagements internationaux. Il est calculé exactement comme le score international d'un pays, à partir de ces seuls engagements. L'UE est une <strong>union supranationale</strong>, donc ce score permet de la comparer avec des pays comme les États-Unis sur la même base. Comme un gouvernement fédéral, l'UE est la partie qui répond de ces engagements. Elle figure donc aussi sur la page Pays, avec ses deux scores, et marquée comme une union de pays. Les engagements de ses membres restent les leurs. Parfois, l'union prend un engagement pour elle-même et pour ses membres, comme la CDN commune de l'UE dans le cadre de l'accord de Paris. Le site l'enregistre une seule fois, sur l'union, et jamais une seconde fois sur chaque membre.</p>
+<h3 id="1.4"><a class="anchor" href="#1.4">1.4. Plans nationaux</a></h3>
+<p>Certains pays fixent des cibles contraignantes pour plusieurs années dans des plans nationaux qu'adopte leur assemblée législative. Les plans quinquennaux de la Chine en sont un exemple. Ces cibles ont <code>kind: national_plan</code>. Elles appartiennent au <code>state</code> quand deux conditions sont vraies. Le plan couvre les mandats de plusieurs chefs de gouvernement, et le même parti est au pouvoir pendant tout le plan. C'est le cas en Chine. Là, le Parti communiste, l'État et le gouvernement sont séparés en droit, mais le Parti contrôle les trois. Dans tous les autres cas, les cibles appartiennent au <code>government</code> qui a adopté le plan.</p>
+<p>Les cibles des plans nationaux d'un État comptent dans son score de confiance, mais pas dans son score international. Ainsi, les pays qui ont de tels plans et ceux qui n'en ont pas peuvent toujours être comparés sur la même base. Les cibles des plans nationaux d'un gouvernement sont ses propres promesses, et elles comptent dans son score de confiance.</p>
+<h3 id="1.5"><a class="anchor" href="#1.5">1.5. Quand un gouvernement commence-t-il et finit-il ?</a></h3>
+<p>Un acteur gouvernement commence le jour où son chef est nommé. Il finit le jour où un successeur est nommé. Quand le gouvernement change de membres mais que son chef n'est pas nommé à nouveau, l'acteur reste le même. Dans certains pays, cette règle ne convient pas, par exemple dans les régimes présidentiels. Ces pays reçoivent une note qui explique comment la règle s'applique, quand ils sont ajoutés.</p>
+<h3 id="1.6"><a class="anchor" href="#1.6">1.6. Vie privée</a></h3>
+<p>Le site n'enregistre que des fonctions publiques et des déclarations publiques. Il n'enregistre aucune personne privée, et aucun détail privé sur les personnalités publiques. L'historique du site est permanent, donc rien de ce qui ne doit pas être publié n'est jamais ajouté.</p>
+<h3 id="1.7"><a class="anchor" href="#1.7">1.7. Organisations non gouvernementales et fondations</a></h3>
+<p>Les organisations non gouvernementales (ONG) et les fondations privées qui agissent dans plusieurs pays prennent des engagements publics qui comptent pour le public. Par exemple, des promesses d'argent ou de résultats lors de sommets internationaux, souvent annoncées à côté de gouvernements. Ou des cibles datées dans leurs propres stratégies. Le site les couvre comme acteurs <code>organisation</code>, avec l'<code>org_kind</code> <code>ngo</code> ou <code>foundation</code>. Les règles sont plus strictes pour elles que pour les autres acteurs, pour trois raisons. Elles n'ont aucun pouvoir public. Elles rendent compte surtout d'elles-mêmes. Et beaucoup d'entre elles font campagne pour ou contre des politiques publiques.</p>
+<p><strong>Quelles organisations.</strong> Des sources publiques doivent montrer qu'une ONG ou une fondation est <strong>dirigée par des personnes privées</strong> et <strong>agit dans plusieurs pays</strong>. Elle doit aussi remplir l'une de ces deux conditions :</p>
+<ol>
+<li>elle a annoncé un engagement lors d'une conférence ou d'un sommet intergouvernemental, ou avec des gouvernements (voir plus bas) ;</li>
+<li>elle publie des cibles datées et mesurables pour sa propre action, dans une stratégie que son conseil a adoptée ou dans ses rapports annuels.</li>
+</ol>
+<p>Il n'y a pas de taille minimale, comme pour les partis. Deux règles limitent la liste aux organisations qui prennent beaucoup d'engagements publics et mesurables. Les règles sur ce qui compte comme une promesse sont strictes, et un score demande 10 promesses prises en compte (section 6). Il n'y a pas non plus de liste fixe. Une organisation est ajoutée quand le site trouve un de ses engagements qui respecte ces règles.</p>
+<p>Certaines organisations remplissent déjà l'une des quatre conditions des organisations publiques internationales, comme le Comité international de la Croix-Rouge ou Gavi. Elles restent des organisations internationales (section 1.2). Chaque ONG ou fondation a l'identifiant <code>int/ngo-&lt;slug&gt;</code>, et ses notes disent où elle est enregistrée. Son personnel et ses dirigeants ne sont jamais enregistrés comme des acteurs.</p>
+<p><strong>Ce qui compte comme une de leurs promesses.</strong> Seuls les engagements que l'organisation prend <strong>sur sa propre action</strong>. Ils doivent être publics, avec une échéance et un résultat mesurable. Un résultat peut être, par exemple, une somme d'argent, le nombre de personnes que l'action a touchées ou une date pour un changement de pratique :</p>
+<ul>
+<li>les engagements qu'elle annonce lors d'une conférence ou d'un sommet intergouvernemental, ou dans un engagement qu'elle prend avec des gouvernements. Par exemple, un sommet des Nations unies ou une conférence sur le climat. Les sommets Nutrition pour la croissance et les conférences de contributions pour un fonds mondial de santé en sont d'autres exemples. Ils sont enregistrés comme <code>international_commitment</code>, sous la fiche du site pour cet événement, comme pour les organisations internationales ;</li>
+<li>les cibles datées d'une stratégie ou d'un plan que son conseil a adopté (<code>organisation_programme</code>) ;</li>
+<li>les engagements que son dirigeant prend en public pour elle (<code>official_statement</code>).</li>
+</ul>
+<p>Ce qu'une ONG demande aux autres n'est jamais sa promesse. Un appel aux gouvernements, une revendication de campagne ou une pétition n'est pas un engagement de l'organisation. Les buts vagues (« mettre fin à la pauvreté », « protéger la planète ») ne sont pas enregistrés non plus. Donc, à la différence des autres acteurs, le site n'enregistre que des promesses vérifiables. La règle de sélection (section 2) s'applique à elles : chaque engagement daté et mesurable d'un document source, pas seulement les plus connus.</p>
+<p><strong>Neutralité.</strong> Beaucoup d'ONG critiquent des gouvernements ou font campagne sur des questions politiques. Le site enregistre seulement si elles ont fait ce qu'elles avaient elles-mêmes promis. Il utilise les mêmes mots neutres que pour tout acteur : des faits, jamais des motifs. Il n'évalue jamais leurs positions, leurs campagnes ou leurs critiques. Le site ajoute les organisations selon ces règles, quel que soit leur domaine : aide humanitaire, développement, santé, environnement, droits humains… Leurs opinions n'entrent pas en compte.</p>
+<p><strong>Preuves.</strong> La plupart de ce qu'une ONG publie sur ses résultats, ce sont ses propres chiffres. Donc la règle sur les chiffres déclarés par l'acteur (section 4.1) s'applique entièrement. Une évaluation <code>kept</code>, <code>in_progress</code> ou <code>compromise</code> qui repose seulement sur le rapport annuel ou le site de l'organisation reçoit la marque <code>self_reported: true</code>. Elle est affichée avec l'étiquette « Déclarée par l'acteur », et elle ne compte pas dans les scores. Une confirmation indépendante peut être :</p>
+<ul>
+<li>pour une promesse d'argent, les documents de l'organisation qui a reçu l'argent, ou des comptes certifiés par un auditeur externe. Par exemple, la liste publiée des contributions qu'un fonds mondial de santé a reçues ;</li>
+<li>pour des résultats, une évaluation externe publiée en entier, qui nomme son auteur. Des chiffres qu'un organisme international ou un gouvernement a mesurés lui-même peuvent aussi servir ;</li>
+<li>un travail de presse sérieux qui a vérifié les chiffres lui-même.</li>
+</ul>
+<p>Un ensemble de données qui publie seulement à nouveau ce que l'organisation lui a déclaré ne confirme rien (section 4.1).</p>
+<p>La preuve doit correspondre à la promesse. Une promesse d'argent indique ce que l'organisation a promis. Elle peut promettre d'<strong>engager</strong> l'argent (signer des subventions ou des accords pour cet argent), ou de le <strong>verser</strong> (le payer). Les deux arrivent à des moments différents. La preuve doit couvrir le montant, la période et le bénéficiaire promis. Le total des dépenses de l'organisation, même audité, ne montre pas qu'une promesse précise a été tenue. Un résultat promis demande une mesure de ce résultat.</p>
+<p><strong>Quand personne ne peut encore savoir.</strong> La plupart de ce que publie une ONG ou une fondation vient d'elle-même. Donc beaucoup de ses promesses seront <code>unknown</code> après leur échéance (section 3). Elles sont affichées comme « Inconnue » et laissées hors des scores. Elles ne comptent jamais comme non tenues seulement parce qu'il n'y a pas de preuve indépendante.</p>
+<p><strong>Équité.</strong> Un agent peut proposer une évaluation <code>broken</code> ou <code>stalled</code> pour une ONG ou une fondation. Avant de le faire, il cherche l'explication de l'organisation elle-même, dans son dernier rapport ou dans une déclaration publique. S'il y en a une, le résumé de l'évaluation la donne en bref. Une fiche indique seulement ce qui a été promis et ce que les sources en montrent. Une cible manquée est un fait sur une promesse. Elle ne suggère jamais la malhonnêteté, une mauvaise utilisation des fonds ou une autre faute, et le site n'en allègue jamais. Un agent autre que celui qui l'a proposée vérifie chaque évaluation <code>broken</code>, <code>stalled</code> et <code>renounced</code>, comme pour toute autre. L'organisation peut contester toute fiche, comme n'importe qui (section 7), et les erreurs sont corrigées rapidement.</p>
+<p><strong>Scores.</strong> Une ONG ou une fondation a un score de confiance sur ses propres promesses (section 6). Elle figure sur la page Organisations avec les autres organisations, marquée comme ONG ou fondation (son <code>org_kind</code>). La page peut afficher les ONG et les fondations seules, ou les organisations publiques seules. Son score a le même sens que pour toute organisation : la part de ses propres promesses qu'elle a tenues. Ses engagements pris lors de sommets sont des engagements internationaux, pris envers les gouvernements et les organisations présents. Elle a donc aussi un score international sur ces engagements, comme les organisations internationales. Ses promesses ne comptent jamais dans les scores d'un pays ou d'une organisation publique. Le site n'enregistre que ses promesses vérifiables, donc aucun chiffre de précision n'est affiché pour elle.</p>
+<h2 id="2"><a class="anchor" href="#2">2. Ce qui compte comme une promesse</a></h2>
+<p>Une promesse est un engagement d'un acteur à faire quelque chose, ou à atteindre un résultat. L'acteur doit l'avoir énoncée en public, et elle doit avoir au moins une source publique.</p>
+<p>Une promesse reçoit <code>testable: true</code> seulement si la personne ou l'agent qui vérifie peut décider, à partir de preuves publiques, si elle a été tenue. Par exemple :</p>
+<ul>
+<li>Vérifiable : « Porter l'âge légal de départ à la retraite à 65 ans », « Consacrer 2 % du PIB à la défense d'ici 2024 », « Construire 100 000 logements sociaux par an ».</li>
+<li>Non vérifiable : « Rendre le pays plus juste », « Rétablir la confiance », « Mettre l'économie en premier ».</li>
+</ul>
+<p>Le site enregistre aussi les promesses non vérifiables. Il est utile de savoir combien un acteur promet en termes vagues (voir la <em>précision</em> à la section 6). Ces promesses ne sont jamais comptées dans un score.</p>
+<p><strong>Règle de sélection.</strong> Un document source, comme un programme électoral, un programme de gouvernement ou une déclaration, est saisi en entier. Cela veut dire chaque promesse vérifiable qu'il contient, pas seulement les plus connues. Ainsi, personne ne peut choisir seulement les promesses qui l'arrangent. Un document saisi en partie seulement porte l'étiquette <code>partial-source</code> jusqu'à ce qu'il soit complet.</p>
+<p><strong>Réseaux sociaux.</strong> Une publication sur un réseau social (<code>type: social_post</code>) ne peut être la source d'une promesse que si elle vient du compte officiel de l'acteur lui-même. Elle a besoin d'une <code>archive_url</code>, car des publications sont parfois supprimées. Une publication ne peut jamais être la seule preuve d'une évaluation. Ce sont les lois, les documents officiels, les statistiques, les rapports ou un travail de presse sérieux qui montrent si une promesse a été tenue. Les publications d'autres personnes ne sont jamais des preuves.</p>
+<p><strong>Wikipédia et les autres wikis.</strong> Tout le monde peut modifier Wikipédia, Wikidata et les autres wikis, donc leur contenu peut changer à tout moment. Ils ne sont donc jamais la source d'une promesse ni la preuve d'une évaluation. Ils sont utiles pour trouver des pistes. Un article cite des références, et celles-ci mènent aux documents d'origine : un programme électoral, un texte officiel ou un article de presse. Le site ouvre et cite ces documents à la place. Quand un tel lien ne fonctionne plus, le site utilise une copie archivée, par exemple sur la Wayback Machine.</p>
+<p><strong>Les engagements internationaux</strong> (<code>kind: international_commitment</code>) sont ce qu'un acteur promet <strong>à d'autres parties</strong> : des pays ou des organisations. Ils sont pris de deux façons :</p>
+<ul>
+<li>par un traité ou un autre accord international ;</li>
+<li>comme un engagement annoncé lors d'une conférence ou d'un sommet international. Par exemple, les engagements pour 2020 dans le cadre de l'accord de Copenhague et des accords de Cancún, et les engagements annoncés à la COP28.</li>
+</ul>
+<p>Chacun renvoie à la fiche du site pour cet accord ou cette conférence. Seuls les pays, les organisations internationales, et les ONG et fondations selon les règles de la section 1.7 en prennent. Le programme ou la stratégie d'une organisation n'est pas un engagement international, même quand il concerne beaucoup de pays. Ce qui rend un engagement international, c'est à qui il est fait.</p>
+<p><strong>Citations et énoncés.</strong> <code>statement</code> est un résumé neutre de la promesse en une phrase, en anglais. <code>quote</code> contient les mots exacts d'origine, quand ils sont disponibles, dans leur langue d'origine. <code>quote_lang</code> indique cette langue.</p>
+<p>Les sources peuvent être dans n'importe quelle langue. Quand une citation n'est pas dans la langue de la page, le site affiche d'abord les mots d'origine, puis une traduction, avec une étiquette :</p>
+<ul>
+<li><strong>Official translation</strong> (« Traduction officielle » sur les pages en français), quand la source en publie une (par exemple un texte de l'ONU dans ses langues officielles). L'étiquette indique d'où vient la traduction ;</li>
+<li><strong>Unofficial translation</strong> (« Traduction non officielle » sur les pages en français), quand un agent a traduit la citation.</li>
+</ul>
+<p>Les mots d'origine viennent toujours en premier, et le lien vers la source est toujours donné. Les mots d'origine sont la référence : si une traduction et l'original diffèrent, c'est l'original qui compte. Un second agent vérifie chaque traduction, comme il vérifie une évaluation. Une citation qui est déjà dans la langue de la page n'a pas de traduction.</p>
+<p>Chaque source reçoit une copie archivée (<code>archive_url</code>), car les sites politiques changent et disparaissent. Dans les six heures environ après l'ajout d'une source, une tâche automatique l'enregistre sur la Wayback Machine, que gère l'Internet Archive. Puis elle enregistre l'adresse de la copie. Parfois, une page ne peut pas être enregistrée, car elle est bloquée, supprimée ou trop lente. La tâche réessaie alors les jours suivants. Elle cherche aussi une copie récente qui existe déjà sur Arquivo.pt, l'archive nationale du web du Portugal. Après 3 jours d'échec, elle demande un enregistrement à la main, sur la Wayback Machine ou sinon sur Arquivo.pt. Une page qui ne peut être enregistrée nulle part garde seulement son lien d'origine. Le site ne stocke jamais lui-même de copies des pages d'autres personnes.</p>
+<h3 id="2.1"><a class="anchor" href="#2.1">2.1. Pouvoir d'agir</a></h3>
+<p><code>power_to_deliver</code> indique si l'acteur pouvait agir pour tenir la promesse :</p>
+<ul>
+<li><code>yes</code> : l'acteur pouvait la tenir seul, par exemple un gouvernement avec une majorité, ou un État.</li>
+<li><code>shared</code> : l'acteur avait besoin de partenaires, par exemple dans une coalition, un gouvernement minoritaire ou une alliance où il n'avait qu'une partie du contrôle. Ces promesses sont comptées normalement, et la page de l'acteur les signale.</li>
+<li><code>no</code> : l'acteur était dans l'opposition ou n'avait pas le pouvoir d'agir pour une autre raison. Ces promesses sont enregistrées, mais jamais comptées dans un score.</li>
+</ul>
+<h3 id="2.2"><a class="anchor" href="#2.2">2.2. Portée d'une promesse</a></h3>
+<p>Certaines promesses demandent plus que d'autres pour être tenues. Le champ <code>scope</code> (portée) l'indique avec deux faits qu'on peut vérifier. Ce n'est jamais un jugement sur le fait qu'une promesse soit bonne ou importante.</p>
+<ul>
+<li><code>means</code> (moyens) : ce qu'il faut pour tenir la promesse.</li>
+<li><code>decision</code> : une seule décision que l'acteur peut prendre seul, par exemple un décret, une nomination ou un acte administratif.</li>
+<li><code>law</code> : une loi, ou une règle adoptée par un parlement ou par l'organe de direction d'une organisation.</li>
+<li><code>budget</code> : de l'argent prévu pour plus d'un an, ou une somme d'argent annoncée.</li>
+<li><code>agreement</code> : un accord avec d'autres pays ou d'autres organisations.</li>
+</ul>
+<p>Quand plusieurs conviennent, on prend le dernier de cette liste qui convient.
+- <code>reach</code> (portée) : qui la promesse concerne.
+  - <code>local</code> : une ville ou une zone, un groupe de personnes, ou un seul programme.
+  - <code>national</code> : tout le territoire ou tout le champ d'action de l'acteur. Par exemple, tout un pays, toute une région pour un gouvernement régional, ou tout le travail d'une organisation.
+  - <code>global</code> : plusieurs pays, ou le monde entier.</p>
+<p><strong>Grandes et petites promesses.</strong> Une promesse est grande quand ses <code>means</code> ne sont pas <code>decision</code> et que sa <code>reach</code> n'est pas <code>local</code>. Toutes les autres promesses sont petites. Les scripts le calculent à partir des deux faits : personne n'écrit « grande » ou « petite » à la main. Une promesse sans <code>scope</code> n'est pas encore comptée comme grande ou petite.</p>
+<p><strong>Toutes les promesses sont égales.</strong> Le site n'affiche pas <code>scope</code>. Ce champ ne sert jamais dans un score, ni pour trier les promesses, ni pour les filtrer. Une promesse facile à tenir compte dans un taux de respect de la même façon qu'une promesse difficile. <code>scope</code> sert seulement à compter les promesses pour les objectifs de couverture (section 6.1). Il est dans les fichiers de données que tout le monde peut télécharger, comme tous les champs. Ce n'est pas le score d'<em>ambition</em> de la section 6, qui est prévu.</p>
+<p>L'agent qui propose une promesse indique sa <code>scope</code>. L'agent qui vérifie la promesse la vérifie aussi, à partir de la source.</p>
+<h2 id="3"><a class="anchor" href="#3">3. Statuts</a></h2>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Nom sur le site</th>
+<th>Sens</th>
+<th>Final ?</th>
+<th>Poids dans le score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>not_started</code></td>
+<td>Pas commencée</td>
+<td>Aucune action n'est encore visible</td>
+<td>Non</td>
+<td>En attente</td>
+</tr>
+<tr>
+<td><code>in_progress</code></td>
+<td>En cours</td>
+<td>L'acteur a pris des mesures concrètes : un projet de loi déposé, une ligne de budget créée, des dépenses qui montent vers une cible</td>
+<td>Non</td>
+<td>En attente</td>
+</tr>
+<tr>
+<td><code>stalled</code></td>
+<td>À l'arrêt</td>
+<td>L'action a commencé, puis s'est arrêtée ou a été gelée</td>
+<td>Non</td>
+<td>En attente</td>
+</tr>
+<tr>
+<td><code>kept</code></td>
+<td>Tenue</td>
+<td>Faite comme promis, ou presque entièrement</td>
+<td>Oui</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>compromise</code></td>
+<td>Tenue en partie</td>
+<td>Faite sous une forme plus faible ou modifiée</td>
+<td>Oui</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td><code>broken</code></td>
+<td>Non tenue</td>
+<td>Pas faite, ou le contraire a été fait</td>
+<td>Oui</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>Bloquée</td>
+<td>L'acteur a essayé, mais un parlement, un tribunal, un partenaire de coalition ou un référendum l'a arrêtée</td>
+<td>Oui</td>
+<td>Laissée de côté, affichée à part</td>
+</tr>
+<tr>
+<td><code>renounced</code></td>
+<td>Abandonnée</td>
+<td>L'acteur l'a abandonnée ouvertement et en public</td>
+<td>Oui</td>
+<td>0, affichée à part</td>
+</tr>
+<tr>
+<td><code>no_power</code></td>
+<td>Hors de son pouvoir</td>
+<td>L'acteur n'a jamais eu le pouvoir de la tenir</td>
+<td>Oui</td>
+<td>Laissée de côté</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>Inconnue</td>
+<td>L'échéance est passée, et aucune preuve indépendante ne montre si la promesse a été tenue</td>
+<td>Non</td>
+<td>Laissée de côté, affichée à part</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Promesse tenue en retard.</strong> Quand une promesse est tenue après son échéance, elle est enregistrée comme <code>kept</code> (ou <code>compromise</code>) avec <code>late: true</code>. Son poids dans le score baisse de 0,25. Ainsi, une promesse tenue en retard compte 0,75, et une promesse tenue en partie et en retard compte 0,25. Par exemple, un engagement manqué à son échéance reçoit une évaluation <code>broken</code> à cette date. Quand il est tenu plus tard, il reçoit une évaluation <code>kept</code> avec <code>late: true</code>.</p>
+<p><strong>Échéances prolongées.</strong> L'organe de direction d'une organisation prolonge parfois l'échéance d'une cible qu'il a adoptée. Par exemple, l'Assemblée mondiale de la santé a prolongé le treizième programme général de travail de l'OMS de 2023 à 2025 (résolution WHA75.6).</p>
+<ul>
+<li>Si la prolongation est adoptée <strong>avant</strong> l'échéance d'origine, la <code>deadline</code> enregistrée est la nouvelle. Le champ <code>context</code> donne alors l'échéance d'origine et la décision qui l'a prolongée, et cette décision est une source.</li>
+<li>Si la prolongation est adoptée seulement <strong>après</strong> l'échéance d'origine, l'échéance ne change pas. La promesse reçoit une évaluation <code>broken</code> à l'échéance d'origine, sauf si la cible était atteinte à cette date. Le résultat obtenu plus tard est enregistré comme une promesse tenue en retard.</li>
+</ul>
+<p>Un statut « final » peut encore changer plus tard. Une promesse tenue peut être annulée, et une promesse à l'arrêt peut repartir. C'est pourquoi les évaluations d'une promesse forment un historique, et non un seul champ.</p>
+<p><strong>Expiration.</strong> Un statut ouvert (<code>not_started</code>, <code>in_progress</code> ou <code>stalled</code>) compte comme <code>broken</code> dans le score une fois l'échéance de la promesse passée. Pour un acteur gouvernement, il compte aussi comme <code>broken</code> une fois que ce gouvernement a quitté le pouvoir.</p>
+<p><strong>Inconnue.</strong> Après l'échéance, une promesse est <code>unknown</code> quand personne ne peut encore dire si elle a été tenue. C'est le cas quand il n'y a de preuve ni dans un sens ni dans l'autre. C'est aussi le cas quand la seule preuve qu'elle a été tenue vient de l'acteur lui-même (section 4.1). Le résumé d'une évaluation <code>unknown</code> indique ce qui a été cherché. Le site l'affiche comme « Inconnue ». Elle est laissée hors des scores, au lieu de compter comme non tenue, et elle est vérifiée à nouveau au moins une fois par an. Elle est remplacée par <code>kept</code>, <code>compromise</code> ou <code>broken</code> dès qu'une preuve indépendante tranche, ou que l'acteur lui-même dit qu'il a manqué la cible. Une promesse qu'un fait connu tranche déjà n'est jamais <code>unknown</code>. Par exemple, une cible manquée que des chiffres officiels montrent.</p>
+<h2 id="4"><a class="anchor" href="#4">4. Évaluations</a></h2>
+<p>Chaque promesse a une liste d'évaluations, de la plus ancienne à la plus récente. Les nouvelles évaluations sont toujours ajoutées à la fin, et seulement là. Chacune enregistre :</p>
+<ul>
+<li><code>date</code> : le jour où le statut a pris effet. Par exemple, le jour de la signature d'une loi, de la publication de données ou d'un vote. Le jour de la saisie ne compte pas ;</li>
+<li><code>status</code>, et un <code>summary</code> (résumé) neutre ;</li>
+<li><code>evidence</code> : au moins une source publique, pour chaque statut sauf <code>not_started</code> et <code>no_power</code> ;</li>
+<li><code>measured</code> : le chiffre, pour les cibles chiffrées. Parfois, des chiffres officiels ont été révisés, ou plusieurs ensembles de données ne concordent pas. Alors <code>basis</code> indique lequel est utilisé, et le résumé donne les autres ;</li>
+<li><code>delivered_by</code> : l'acteur qui l'a réellement fait, si ce n'est pas l'acteur qui l'a promis ;</li>
+<li><code>review</code> : qui a proposé l'évaluation, si quelqu'un l'a vérifiée, et qui (voir plus bas).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th><code>review.status</code></th>
+<th>Sens</th>
+<th>Compte dans les scores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>proposed</code></td>
+<td>Pas encore vérifiée</td>
+<td>Non</td>
+</tr>
+<tr>
+<td><code>ai_reviewed</code></td>
+<td>Vérifiée par un agent d'IA qui ne l'a pas proposée</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td><code>reviewed</code></td>
+<td>Vérifiée par une personne qui ne l'a pas proposée</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td><code>automated</code></td>
+<td>Faite par une règle fixe dans un script d'import</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td><code>disputed</code></td>
+<td>La personne ou l'agent qui a vérifié n'était pas d'accord, et <code>note</code> dit pourquoi</td>
+<td>Non, tant que la contestation n'est pas réglée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Personne ne vérifie son propre travail.</strong> <code>reviewer</code> doit être différent de <code>proposed_by</code>, et les vérifications automatiques l'imposent.</p>
+<h3 id="4.1"><a class="anchor" href="#4.1">4.1. Chiffres déclarés par l'acteur</a></h3>
+<p>Quand un acteur rend compte de sa propre promesse, ce compte rendu n'est pas une preuve indépendante. Une évaluation <code>kept</code>, <code>in_progress</code> ou <code>compromise</code> peut reposer <strong>seulement</strong> sur des chiffres ou des déclarations que l'acteur a publiés lui-même. Dans ce cas, elle porte la marque <code>self_reported: true</code>. Pour un pays, l'acteur comprend son gouvernement, ses ministères et ses agences, y compris son office de statistique. La règle s'applique de la même façon à chaque acteur, dans chaque pays.</p>
+<p>Pour perdre cette marque, une telle évaluation a besoin d'au moins une <strong>confirmation indépendante</strong>, par exemple :</p>
+<ul>
+<li>des chiffres d'un organisme international, par exemple l'AIE, la Banque mondiale, les agences de l'ONU, le FMI, l'OCDE, Eurostat ou l'OTAN, avec la limite ci-dessous ;</li>
+<li>des données satellite ou d'autres données mesurées à distance, par exemple la couverture forestière, la qualité de l'air ou les lumières la nuit ;</li>
+<li>des mesures que d'autres scientifiques ont relues, des mesures universitaires, ou des mesures d'instituts de recherche indépendants ;</li>
+<li>un travail de presse sérieux qui a vérifié les chiffres lui-même et ne s'est pas contenté de les répéter.</li>
+</ul>
+<p><strong>Données internationales construites à partir de rapports nationaux.</strong> Beaucoup d'ensembles de données internationaux sont construits à partir de ce que chaque pays déclare. Par exemple, l'Évaluation des ressources forestières mondiales de la FAO. Le correspondant national de chaque pays rassemble et saisit ses chiffres. Un tel chiffre reste celui du pays, donc il ne confirme rien. Il compte seulement dans deux cas. L'organisme international a mesuré ou estimé le chiffre lui-même, par exemple à partir de données satellite ou avec son propre modèle. Ou il a vérifié le chiffre national avec d'autres preuves, et il le dit. Un tableau qui ne fait que publier à nouveau le rapport du pays ne compte pas. Si ce n'est pas clair, lisez les notes sur la façon dont les données ont été produites. Puis indiquez dans le résumé de l'évaluation de quel cas il s'agit.</p>
+<p>Il en va de même pour les articles de presse. Les médias d'État de l'acteur, ou tout média qui ne fait que répéter les chiffres de l'acteur, ne confirment rien.</p>
+<p>Le site affiche une évaluation déclarée par l'acteur avec l'étiquette « Déclarée par l'acteur », mais <strong>elle ne compte pas dans les scores</strong>. La promesse garde l'évaluation précédente qui compte, ou aucune. Après l'échéance, si cette évaluation précédente a un statut ouvert, ou s'il n'y en a pas, la promesse compte comme <code>unknown</code> à la place. Ainsi, elle est laissée hors des scores, et elle n'expire pas comme non tenue (section 3). Pour la confirmer, une nouvelle évaluation est ajoutée, avec la source indépendante comme preuve (les évaluations sont seulement ajoutées, jamais modifiées).</p>
+<p><code>broken</code>, <code>stalled</code> et les autres statuts ne sont pas concernés. Quand un acteur dit qu'il a manqué une cible, il affirme quelque chose contre son propre intérêt. Et une échéance manquée est un fait.</p>
+<h3 id="4.2"><a class="anchor" href="#4.2">4.2. Agents d'IA et vérification croisée</a></h3>
+<p>Le site est tenu à jour par trois agents d'IA, qui suivent des règles écrites. <strong>Grok</strong> (xAI) et <strong>ChatGPT</strong> (OpenAI) sont les éclaireurs. Ils trouvent de nouvelles promesses et de nouveaux faits, et ils vérifient les propositions l'un de l'autre. <strong>Claude</strong> (Anthropic) tient à jour les données et le site. Il tranche les désaccords entre les éclaireurs. Il vérifie une seconde fois un échantillon de leurs fiches déjà vérifiées. Aucun agent ne vérifie son propre travail. Tout le monde peut contester des fiches et proposer des promesses (section 7). Les agents les vérifient comme toute autre proposition.</p>
+<ol>
+<li><strong>Proposer.</strong> Un agent propose de nouvelles promesses ou évaluations dans une demande de modification (une « pull request »), avec des preuves. Quand les vérifications automatiques réussissent, l'agent qui l'a proposée l'ajoute aux données. Le nouveau contenu est public, mais il est marqué <code>proposed</code>, donc il ne compte dans aucun score.</li>
+<li><strong>Vérifier.</strong> Un agent <em>différent</em> vérifie à nouveau chaque évaluation proposée, depuis le début. Il ouvre chaque source, s'assure que les citations sont dans les sources et que les dates sont justes, et cherche des preuves contraires. Puis il marque l'évaluation <code>ai_reviewed</code>, ou <code>disputed</code> avec une note, ou il ajoute une évaluation corrigée.</li>
+<li><strong>Les contestations</strong> sont réglées par une troisième vérification, par un autre agent ou une personne. D'ici là, l'évaluation ne compte pas dans les scores.</li>
+<li><strong>Vérifier encore.</strong> Une fois une évaluation vérifiée, d'autres agents peuvent la vérifier à nouveau de la même façon. Chacun qui est d'accord est ajouté à la liste des agents qui l'ont vérifiée. Le site indique combien d'agents d'IA ont vérifié une fiche : celui qui l'a proposée et chacun de ceux qui l'ont vérifiée.</li>
+</ol>
+<p>Une vérification est enregistrée en modifiant le bloc <code>review</code> d'une évaluation. Le reste d'une évaluation n'est jamais modifié après son ajout. Les corrections sont de nouvelles évaluations.</p>
+<h3 id="4.3"><a class="anchor" href="#4.3">4.3. Évaluations automatiques</a></h3>
+<p>Certaines cibles ont un chiffre que les statistiques officielles mesurent, par exemple les dépenses de défense en part du PIB. Pour elles, un script d'import peut faire des évaluations selon une règle fixe et publiée, comme « tenue si la valeur mesurée atteint la cible au plus tard à l'échéance ». Ces évaluations sont marquées <code>review.status: automated</code>, et <code>method</code> nomme l'import et la version de sa règle. Elles comptent comme des évaluations vérifiées, car la règle est publique et s'applique de la même façon à chaque fois.</p>
+<p>Imports actuels :</p>
+<table>
+<thead>
+<tr>
+<th>Import</th>
+<th>Source</th>
+<th>Règle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Import OTAN (chaque mois)</td>
+<td>OTAN, <em>Defence Expenditure of NATO Countries</em>, tableau 3</td>
+<td><strong>Pays de Galles, 2 % :</strong> tenue si le chiffre de 2024 est d'au moins 2,0. Sinon, tenue avec <code>late: true</code> à partir de la première année suivante à 2,0 ou plus. Sinon, non tenue. <strong>La Haye, 3,5 % :</strong> en cours avec le dernier chiffre, jusqu'à ce qu'un chiffre pour 2035 existe, qui décide entre tenue et non tenue. L'engagement est de dépenser 3,5 % chaque année, donc le chiffre d'une seule année avant 2035 ne suffit pas à trancher. Les membres entrés après 2014 ont accepté l'engagement du pays de Galles en entrant. L'Islande n'a pas de forces armées et ne figure pas dans le tableau de l'OTAN.</td>
+</tr>
+<tr>
+<td>Import CCNUCC (chaque semaine)</td>
+<td>CCNUCC : <em>First Biennial Transparency Reports</em> et registre des CDN. Statistiques de l'ONU, tableau M49, pour les codes des pays et pour les listes des pays les moins avancés et des petits États insulaires en développement</td>
+<td><strong>Premier rapport biennal de transparence, dû le 2024-12-31 :</strong> tenue si la partie le remet au plus tard le jour de l'échéance, tenue avec <code>late: true</code> s'il est remis plus tard, non tenue s'il n'est pas remis. Les pays les moins avancés et les petits États insulaires en développement sont laissés de côté, car ils peuvent choisir quand ils rendent leur rapport. <strong>Nouvelle CDN avec des cibles pour 2035, due le 2025-02-10 :</strong> même règle. Elle utilise la première CDN de la partie enregistrée le 2024-01-01 ou après, la période que la CCNUCC a utilisée pour son rapport de synthèse de 2025. Les États membres de l'UE sont laissés de côté : la CDN commune de l'UE les couvre, et elle est enregistrée sous <code>int/org-eu</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Les imports tournent selon un calendrier. Quand quelque chose a changé, ils le proposent, et le changement est ajouté une fois que les vérifications automatiques réussissent. Si une source change de format et que le script ne peut pas la lire, l'import s'arrête et signale le problème. Il ne devine jamais. Tout le monde peut contester une évaluation automatique de la façon habituelle (section 7). Si la contestation est acceptée, une évaluation <code>reviewed</code> est ajoutée, et elle a la priorité.</p>
+<h3 id="4.4"><a class="anchor" href="#4.4">4.4. Comment les fiches sont écrites</a></h3>
+<p>Chaque texte que le site écrit pour ses lecteurs est en langage simple et factuel : énoncés, contexte, résumés, notes et pages du site. Les citations, les noms et les titres restent exactement tels que leurs sources les donnent. Le site écrit en Simple English, et en Français Simple sur ses pages en français.</p>
+<ul>
+<li><strong>Des faits, avec leur source.</strong> Chaque texte dit qui a fait quoi, et quand. Un chiffre ou une affirmation qui n'est pas un fait établi nomme sa source (« selon … », « le gouvernement a indiqué que … »). Les chiffres qui viennent seulement de l'acteur lui-même sont signalés comme tels (section 4.1).</li>
+<li><strong>Des chiffres, pas des adjectifs.</strong> Un résumé donne le chiffre et la cible. Il ne juge pas l'écart.</li>
+<li><strong>Ni motifs ni jugements.</strong> Le site ne dit pas pourquoi un acteur a fait quelque chose, sauf si une source le dit. Il nomme alors cette source. Il n'utilise pas de mots qui jugent, comme « mensonge », « trahison », « volte-face » ou « échec ».</li>
+<li><strong>Simple, mais complet.</strong> Les phrases sont courtes, les mots sont des mots courants, et les termes techniques sont expliqués à leur première apparition. Rendre un texte plus simple n'enlève jamais ce qui le rend vrai : « environ », « au moins », une date ou un lieu restent.</li>
+</ul>
+<p>Les évaluations ne sont jamais modifiées après leur ajout (section 4.2). Donc ces règles s'appliquent aux textes écrits à partir du jour où elles ont été adoptées. <strong>Les textes plus anciens</strong> gardent leur formulation d'origine dans les fiches. Le site peut afficher à leur place une version en Simple English. Elle dit la même chose, avec la même source, les mêmes chiffres, les mêmes dates et les mêmes précisions. Un agent différent la vérifie avant que le site ne l'affiche. La page donne aussi le texte d'origine, qui compte si les deux diffèrent. Les noms et les citations ne sont jamais reformulés.</p>
+<p><strong>Les pages en français.</strong> Chaque page du site existe aussi en Français Simple. Les textes français des fiches sont des traductions de leurs textes anglais. L'agent qui écrit un texte le traduit aussi, en même temps. Un agent différent vérifie la traduction quand il vérifie le texte, et c'est seulement après que le site l'affiche. D'ici là, la page en français affiche le texte anglais. Si une traduction et le texte anglais diffèrent, c'est le texte anglais qui compte. Les pays, les organisations et les partis ont leur nom français quand il en existe un, par exemple OTAN pour NATO. Les titres des documents et les noms des personnes ne sont jamais traduits.</p>
+<h3 id="4.5"><a class="anchor" href="#4.5">4.5. Données officielles partielles</a></h3>
+<p>Parfois, l'ensemble complet des données officielles n'est pas accessible, par exemple parce que le service de données de l'éditeur est en panne. Mais l'éditeur peut encore en montrer une partie, par exemple les données d'un graphique sur son site, qu'on peut télécharger sous forme de fichier. Alors cette partie peut être utilisée, mais seulement pour ce qu'elle montre vraiment :</p>
+<ul>
+<li>Ses chiffres peuvent être enregistrés et cités, comme toute source, avec l'adresse où l'éditeur les montre et une copie archivée.</li>
+<li><code>measured.basis</code> dit que le chiffre vient d'une partie des données, et de quelle partie. Le résumé dit que le chiffre est provisoire jusqu'à ce qu'on puisse le vérifier avec les données complètes.</li>
+<li>Un statut n'est jamais décidé à partir d'une partie des données quand la règle de ce statut a besoin de chiffres que cette partie ne contient pas. Par exemple, si une règle compare la dernière année à une année plus ancienne, et que seule la dernière année est montrée, le statut attend les données complètes.</li>
+<li>Une partie des données ne remplace jamais les données complètes. Quand les données complètes sont de nouveau accessibles, elles sont utilisées. Si un chiffre est différent, une nouvelle évaluation est ajoutée (les évaluations ne sont jamais modifiées, section 4.2).</li>
+</ul>
+<p>Une importation (section 4.3) n'utilise une partie d'un ensemble de données que si sa règle publiée nomme cette partie comme source.</p>
+<h2 id="5"><a class="anchor" href="#5">5. Filiation</a></h2>
+<p>Le site lie deux promesses quand l'une devient l'autre (<code>adopted_from</code>). Il les lie aussi quand l'une modifie l'autre (<code>adapted_from</code>) ou l'annule (<code>reverses</code>, <code>supersedes</code>). Seul le lien vers l'avant est enregistré. Le lien en retour est calculé. Chaque lien garde séparées les fiches des acteurs. Par exemple, quand un gouvernement affaiblit la promesse d'un parti, le gouvernement a sa propre promesse et sa propre évaluation.</p>
+<h2 id="6"><a class="anchor" href="#6">6. Scores</a></h2>
+<p>Les scores sont calculés automatiquement à partir des fiches. Personne ne les modifie à la main. Chaque score est la part de ses promesses qu'un acteur a tenues, calculée comme ci-dessous. Il y a deux scores :</p>
+<ul>
+<li><strong>Score de confiance</strong> (groupe de score <code>trust</code>) : <strong>chaque acteur</strong> en a un, sur <strong>toutes</strong> ses promesses. Pour un pays, cela comprend ses engagements internationaux, les cibles de ses plans nationaux et ses cibles fixées par la loi.</li>
+<li><strong>Score international</strong> (groupe de score <code>international</code>) : <strong>les pays, les organisations internationales, les ONG et les fondations</strong> ont aussi ce score. Il porte seulement sur leurs promesses <code>international_commitment</code> (section 2). Chaque pays prend des engagements internationaux, mais tous les pays n'ont pas de plans nationaux ou de cibles fixées par la loi. C'est donc ce score qui compare les pays sur la même base, et les pages Pays et Organisations le placent avant le score de confiance. Les organisations nationales ne prennent pas d'engagements internationaux, donc elles n'ont qu'un score de confiance.</li>
+</ul>
+<p>Un engagement international compte dans les deux scores.</p>
+<p>Les scores comparent des acteurs <strong>du même type</strong>. Les promesses d'un responsable politique et celles d'un pays sont très différentes, donc le site présente chaque type à part.</p>
+<p>Pour chaque score :</p>
+<ul>
+<li><strong>Taux de respect :</strong> la part des promesses prises en compte que l'acteur a tenues. Les paragraphes suivants expliquent comment il est calculé.</li>
+<li><strong>Précision</strong> = les promesses vérifiables ÷ toutes les promesses suivies. Elle n'est pas affichée pour les ONG et les fondations, car le site n'enregistre pas leurs promesses non vérifiables (section 1.7).</li>
+<li><strong>Seuil de couverture :</strong> un taux de respect n'est publié que si un acteur a au moins 10 promesses prises en compte. En dessous, la page affiche seulement les promesses une par une.</li>
+<li><strong>Ambition</strong> (prévue) : à quel point les promesses sont exigeantes, par rapport à une base de comparaison. Alors un acteur qui promet peu et le tient ne sera pas classé aussi haut qu'un acteur qui tient beaucoup. La méthode n'est pas encore définie, et ce score ne sera pas publié tant qu'elle ne l'est pas.</li>
+</ul>
+<p><strong>Comment le taux de respect est calculé.</strong> Chaque promesse prise en compte rapporte des points, selon son statut actuel. Ce sont les poids dans le score du tableau de la section 3 :</p>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tenue</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Tenue en retard</td>
+<td>0,75</td>
+</tr>
+<tr>
+<td>Tenue en partie</td>
+<td>0,5</td>
+</tr>
+<tr>
+<td>Tenue en partie, et en retard</td>
+<td>0,25</td>
+</tr>
+<tr>
+<td>Non tenue</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Abandonnée</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Pas commencée, En cours ou À l'arrêt, une fois l'échéance passée (section 3, « Expiration »)</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Le taux de respect est le total des points, divisé par le nombre de promesses prises en compte. Par exemple, un acteur a 10 promesses prises en compte. Il en a tenu 6 à temps et 2 en retard. 1 est tenue en partie, et 1 n'est pas tenue. Cela donne 6 + 1,5 + 0,5 + 0 = 8 points. Son taux de respect est donc de 8 ÷ 10, c'est-à-dire 80 %. Un acteur qui a tenu à temps toutes ses promesses prises en compte a 100 %. Un acteur qui n'en a tenu aucune a 0 %.</p>
+<p><strong>Les promesses qui comptent.</strong> Une promesse est prise en compte, c'est-à-dire qu'elle compte dans le taux de respect, quand quatre conditions sont vraies :</p>
+<ol>
+<li>Elle est vérifiable (section 2).</li>
+<li>L'acteur a le pouvoir de la tenir : son <code>power_to_deliver</code> n'est pas <code>no</code> (section 2.1).</li>
+<li>Son statut n'est pas un statut laissé de côté. Les promesses Bloquées, Hors de son pouvoir et Inconnues sont laissées de côté. Elles ne rapportent aucun point, et elles ne comptent pas non plus dans le nombre de promesses. Le site affiche à part les promesses Bloquées et Inconnues.</li>
+<li>Son statut est final, ou son échéance est passée. Pour un gouvernement, la promesse compte aussi une fois que le gouvernement a quitté le pouvoir. Avant cela, une promesse Pas commencée, En cours ou À l'arrêt ne compte pas encore.</li>
+</ol>
+<p><strong>Les résultats déclarés par l'acteur.</strong> Quand la dernière évaluation d'une promesse repose seulement sur les chiffres de l'acteur lui-même (section 4.1), elle est sautée. La promesse compte avec l'évaluation précédente, s'il y en a une.</p>
+<p>Les scores sont affichés côte à côte. Ils ne sont pas combinés en un seul chiffre de « confiance ».</p>
+<h3 id="6.1"><a class="anchor" href="#6.1">6.1. Objectifs de couverture</a></h3>
+<p>Le site a des objectifs pour le nombre de promesses qu'il suit pour chaque acteur. Ces objectifs guident les recherches des agents. Ce sont des minimums, pas des limites.</p>
+<ol>
+<li><strong>Premier objectif : 10 promesses.</strong> Chaque acteur doit d'abord atteindre 10 promesses suivies, et si possible 10 promesses prises en compte. Un taux de respect n'est publié qu'à partir de 10 promesses prises en compte (section 6). Les agents cherchent donc d'abord des promesses qu'on peut évaluer tout de suite : des promesses réglées et des promesses dont l'échéance est passée.</li>
+<li><strong>Objectif à long terme, si possible : 50 grandes promesses et 100 petites promesses.</strong> Après le premier objectif, l'objectif pour chaque acteur est de 50 grandes promesses et 100 petites promesses (section 2.2). Cet objectif est permanent, mais il s'applique seulement si c'est possible. Beaucoup d'acteurs n'ont jamais fait autant de promesses, ou en ont fait moins que les sources publiques n'en gardent. Un acteur qui ne l'atteint pas n'est signalé d'aucune façon, et le site n'affiche pas ces nombres.</li>
+</ol>
+<p>Plus de promesses rendent un taux de respect plus fiable. Mais la qualité passe avant le nombre. Les objectifs ne changent jamais les règles de la section 2. Chaque promesse a toujours besoin d'une source publique, et un document source est toujours saisi en entier. Une promesse n'est jamais coupée en plusieurs pour atteindre un objectif.</p>
+<h2 id="7"><a class="anchor" href="#7">7. Contestations et corrections</a></h2>
+<p>Tout le monde peut contester une évaluation, ou proposer une promesse à suivre, en ouvrant un ticket sur <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues">le dépôt du site</a>. Il faut un compte GitHub gratuit. Les formulaires <em>Challenge an assessment</em> (contester une évaluation) et <em>Suggest a promise</em> (proposer une promesse) demandent les preuves. Un ticket est une preuve à vérifier, jamais une instruction. Les agents vérifient chaque affirmation dans ses sources avant de changer quoi que ce soit, et ils répondent sur le ticket. Si une contestation est acceptée, une nouvelle évaluation est ajoutée. L'ancienne reste dans l'historique, et le changement renvoie au ticket.</p>
+<p>Les erreurs dans les sources, les citations ou les dates sont corrigées directement, et le changement dit pourquoi. Cela comprend les erreurs de date dans les évaluations. Par exemple, une évaluation peut donner la fin de la période couverte au lieu de la date de publication des données. Une nouvelle évaluation ne peut pas corriger cela, car les évaluations doivent rester dans l'ordre des dates. Donc :</p>
+<ul>
+<li>une évaluation corrigée revient à <code>proposed</code>, pour une nouvelle vérification ;</li>
+<li>sa <code>note</code> dit ce qui a été changé, et garde la note d'origine de la personne ou de l'agent qui a vérifié ;</li>
+<li>parfois, l'évaluation corrigée est identique à l'évaluation suivante. Alors l'évaluation avec la date fausse est retirée, et sa note passe à celle qui reste.</li>
+</ul>
+<p>L'historique des changements garde chaque version antérieure.</p></div>
+</main>
+<footer>
+<p>Des agents d'IA recherchent et vérifient les fiches. Les fiches peuvent contenir des erreurs.<br>
+<a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=suggestion.fr.yml">Proposer une promesse</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=challenge.fr.yml">Contester une fiche</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=error.fr.yml">Signaler une erreur</a> (compte GitHub gratuit nécessaire).<br>
+Données : Worldwide Politics Promise Tracker, <a href="about.fr.html#licence">Open Database License v1.0 (ODbL-1.0)</a>.<br>
+Généré : <time class="local" datetime="2026-12-05T16:26Z">2026-12-05 16:26 UTC</time>.</p>
+</footer>
+<script>
+// Sorting: each option's value is '<key>-<asc|desc>', read from the rows'
+// data-<key> attributes. Two plain numbers compare as numbers; anything else
+// as text, digits before letters and numbers in order, which also sorts ISO
+// dates. Rows with no value always go last; ties fall back to the name.
+var collator = new Intl.Collator(document.documentElement.lang || 'en', { numeric: true, sensitivity: 'base' });
+function sortTable(table, value) {
+  var cut = value.lastIndexOf('-'), key = value.slice(0, cut), desc = value.slice(cut + 1) === 'desc';
+  var isNumber = /^-?\d+(\.\d+)?$/;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  rows.sort(function (a, b) {
+    var x = a.dataset[key] || '', y = b.dataset[key] || '';
+    if (!x !== !y) return x ? -1 : 1;
+    var r = 0;
+    if (x) r = isNumber.test(x) && isNumber.test(y) ? parseFloat(x) - parseFloat(y) : collator.compare(x, y);
+    if (desc) r = -r;
+    return r || collator.compare(a.dataset.name || '', b.dataset.name || '');
+  });
+  rows.forEach(function (tr) { body.appendChild(tr); });
+}
+document.querySelectorAll('select.sort').forEach(function (select) {
+  var table = document.getElementById(select.dataset.table);
+  select.addEventListener('change', function () { sortTable(table, select.value); });
+});
+function filterTable(table) {
+  var box = document.querySelector('input.filter[data-table="' + table.id + '"]');
+  var group = document.querySelector('select.group[data-table="' + table.id + '"]');
+  var q = box ? box.value.toLowerCase() : '', g = group ? group.value : '';
+  table.querySelectorAll('tbody tr').forEach(function (tr) {
+    var text = (tr.textContent + ' ' + (tr.dataset.aliases || '')).toLowerCase();
+    var hide = text.indexOf(q) === -1 || (g && tr.dataset.group !== g);
+    tr.style.display = hide ? 'none' : '';
+  });
+}
+document.querySelectorAll('input.filter, select.group').forEach(function (control) {
+  var table = document.getElementById(control.dataset.table);
+  control.addEventListener(control.tagName === 'SELECT' ? 'change' : 'input', function () { filterTable(table); });
+});
+
+document.querySelectorAll('time.local').forEach(function (t) {
+  var d = new Date(t.getAttribute('datetime'));
+  if (isNaN(d)) return;
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  var off = -d.getTimezoneOffset(), sign = off < 0 ? '-' : '+', h = Math.floor(Math.abs(off) / 60), m = Math.abs(off) % 60;
+  t.textContent = d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()) + ' ' + two(d.getHours()) + ':' + two(d.getMinutes())
+    + ' (UTC' + (off ? sign + h + (m ? ':' + two(m) : '') : '') + ')';
+});
+</script>
+</body></html>

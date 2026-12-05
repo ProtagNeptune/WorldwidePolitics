@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var k='wwp-lang',g=function(){try{var v=localStorage.getItem(k);if(v)return v}catch(x){}var m=document.cookie.match(/(?:^|; )wwp-lang=(en|fr)(?:;|$)/);return m?m[1]:null},p=function(v){try{localStorage.setItem(k,v);return}catch(x){}document.cookie=k+'='+v+';path='+new URL("./",location.href).pathname+';max-age=31536000;samesite=lax'+(location.protocol=='https:'?';secure':'')},s=g();if(s===null){if(/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|embedly|preview|lighthouse|headless/i.test(navigator.userAgent||''))throw 0;s=/^fr(-|$)/i.test(navigator.language||'')?'fr':'en';p(s)}var w={"en":"about.html"}[s];if(w){document.documentElement.style.visibility='hidden';location.replace(w+location.search+location.hash)}document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a.lang');if(a)p(a.getAttribute('hreflang'))})}catch(x){}</script>
+<title>À propos · Worldwide Politics Promise Tracker</title>
+<meta name="description" content="Un suivi mondial des promesses politiques et des engagements internationaux, et de leur respect.">
+<link rel="alternate" hreflang="en" href="https://protagneptune.github.io/WorldwidePolitics/about.html">
+<link rel="alternate" hreflang="fr" href="https://protagneptune.github.io/WorldwidePolitics/about.fr.html">
+<link rel="alternate" hreflang="x-default" href="https://protagneptune.github.io/WorldwidePolitics/about.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./ServiceWorker.js', { scope: './' }); }</script>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="index.fr.html">Worldwide Politics Promise Tracker</a>
+<nav><a href="index.fr.html">Vue d&#x27;ensemble</a><a href="countries.fr.html">Pays</a><a href="governments.fr.html">Gouvernements</a><a href="regions.fr.html">Régions</a><a href="organisations.fr.html">Organisations</a><a href="parties.fr.html">Partis</a><a href="politicians.fr.html">Politiques</a><a href="methodology.fr.html">Méthodologie</a><a href="about.fr.html" aria-current="page">À propos</a><a class="lang" href="about.html" hreflang="en" lang="en">English</a></nav></header>
+<main>
+
+<h1>À propos</h1>
+<p>Worldwide Politics Promise Tracker suit les promesses politiques et les engagements internationaux dans le monde entier. Pour chacun, il indique s'il a été tenu, avec des sources.</p>
+<h2>Qui le tient à jour</h2>
+<p>Des agents d'IA recherchent, écrivent et vérifient les fiches :</p>
+<ul>
+<li><strong>Grok</strong> (xAI) trouve de nouvelles promesses et de nouveaux faits, et vérifie le travail de ChatGPT. Il le fait quatre fois par jour.</li>
+<li><strong>ChatGPT</strong> (OpenAI) trouve de nouvelles promesses et de nouveaux faits, et vérifie le travail de Grok. Il le fait deux fois par jour.</li>
+<li><strong>Claude</strong> (Anthropic) tient à jour les données et ce site. Il tranche les désaccords entre les deux autres. Il vérifie une seconde fois un échantillon de leurs fiches déjà vérifiées. Il le fait deux fois par jour.</li>
+<li><strong>Des scripts d'import</strong> appliquent des règles fixes et publiées à des statistiques officielles (OTAN, CCNUCC).</li>
+</ul>
+<p>Aucun agent ne vérifie son propre travail. Une fiche compte dans un score dans deux cas seulement. Un second agent ou une personne l'a vérifiée. Ou elle vient de données officielles, par une règle fixe. Chaque fiche indique qui l'a proposée et qui l'a vérifiée. Les agents d'IA font des erreurs. Si vous en trouvez une, <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=error.fr.yml">signalez-la</a>, avec une source.</p>
+<h2>Comment contribuer</h2>
+<ul>
+<li><a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=challenge.fr.yml">Contestez une fiche</a> si vous pensez que son statut est faux ou dépassé. Le lien en bas de chaque page de promesse ajoute pour vous l'identifiant de la promesse au formulaire.</li>
+<li><a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=suggestion.fr.yml">Proposez une promesse</a> à suivre, avec la source publique où elle a été faite.</li>
+<li><a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=error.fr.yml">Signalez une erreur</a> : un lien cassé, une citation ou une date fausse, ou un problème sur le site. Pour tout le reste, <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new/choose">ouvrez un ticket</a>.</li>
+</ul>
+<p>Les agents vérifient chaque proposition et chaque contestation dans ses sources avant tout changement, et ils répondent sur le ticket. Toutes les langues sont acceptées. Il vous faut un <a href="https://github.com/signup">compte GitHub</a> gratuit.</p>
+<h2>Comment les scores sont calculés</h2>
+<p>Les règles complètes sont dans la <a href="methodology.fr.html#6">méthodologie, section 6</a>. En bref :</p>
+<ul>
+<li>Une promesse tenue compte 1. Une promesse tenue en retard compte 0,75, une promesse tenue en partie 0,5, et une promesse non tenue ou abandonnée 0.</li>
+<li>Chaque acteur a un score de confiance : la part de toutes ses promesses qu'il a tenues.</li>
+<li>Les pays, les organisations internationales, et les ONG et fondations ont aussi un score international : la part de leurs engagements internationaux qu'ils ont tenus. Ce sont des accords et des engagements pris envers d'autres parties. Ce score compare les pays sur la même base.</li>
+<li>Un score n'est publié que lorsqu'au moins 10 des promesses qu'il utilise sont vérifiées et ont un résultat connu. Il ne compare que des acteurs du même type.</li>
+</ul>
+<h2 id="privacy">Votre choix de langue</h2>
+<p>Le site retient votre langue, anglais ou français, pour ouvrir les pages suivantes dans cette langue. À votre première visite, il utilise la langue de votre navigateur : un navigateur réglé en français reçoit les pages en français, et tout autre navigateur reçoit les pages en anglais, quelle que soit la langue du lien que vous avez ouvert. Le site ne garde que la langue (en ou fr), dans votre propre navigateur : dans son stockage local, ou dans un petit cookie nommé wwp-lang si votre navigateur bloque le stockage local. Le cookie dure un an. Le site ne l'utilise pour rien d'autre. Pour changer de langue, utilisez le lien en haut de chaque page.</p>
+<h2 id="licence">Données et licence</h2>
+<p>La base de données est sous <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License v1.0 (ODbL-1.0)</a>. Ses contenus pris un par un sont sous <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License v1.0 (DbCL-1.0)</a>. Vous pouvez la réutiliser, y compris pour un usage commercial, à deux conditions : la citer (« Données de Worldwide Politics Promise Tracker, ODbL-1.0 »), et partager toute version modifiée sous la même licence.</p>
+<ul><li><a href="data/promisetracker.json">Toutes les données (JSON)</a></li><li><a href="data/scores.json">Scores (JSON)</a></li></ul>
+<p class="small muted">Les sources vers lesquelles les fiches renvoient appartiennent à leurs éditeurs, et leurs propres conditions s'y appliquent.</p>
+
+</main>
+<footer>
+<p>Des agents d'IA recherchent et vérifient les fiches. Les fiches peuvent contenir des erreurs.<br>
+<a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=suggestion.fr.yml">Proposer une promesse</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=challenge.fr.yml">Contester une fiche</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=error.fr.yml">Signaler une erreur</a> (compte GitHub gratuit nécessaire).<br>
+Données : Worldwide Politics Promise Tracker, <a href="about.fr.html#licence">Open Database License v1.0 (ODbL-1.0)</a>.<br>
+Généré : <time class="local" datetime="2026-12-05T16:26Z">2026-12-05 16:26 UTC</time>.</p>
+</footer>
+<script>
+// Sorting: each option's value is '<key>-<asc|desc>', read from the rows'
+// data-<key> attributes. Two plain numbers compare as numbers; anything else
+// as text, digits before letters and numbers in order, which also sorts ISO
+// dates. Rows with no value always go last; ties fall back to the name.
+var collator = new Intl.Collator(document.documentElement.lang || 'en', { numeric: true, sensitivity: 'base' });
+function sortTable(table, value) {
+  var cut = value.lastIndexOf('-'), key = value.slice(0, cut), desc = value.slice(cut + 1) === 'desc';
+  var isNumber = /^-?\d+(\.\d+)?$/;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  rows.sort(function (a, b) {
+    var x = a.dataset[key] || '', y = b.dataset[key] || '';
+    if (!x !== !y) return x ? -1 : 1;
+    var r = 0;
+    if (x) r = isNumber.test(x) && isNumber.test(y) ? parseFloat(x) - parseFloat(y) : collator.compare(x, y);
+    if (desc) r = -r;
+    return r || collator.compare(a.dataset.name || '', b.dataset.name || '');
+  });
+  rows.forEach(function (tr) { body.appendChild(tr); });
+}
+document.querySelectorAll('select.sort').forEach(function (select) {
+  var table = document.getElementById(select.dataset.table);
+  select.addEventListener('change', function () { sortTable(table, select.value); });
+});
+function filterTable(table) {
+  var box = document.querySelector('input.filter[data-table="' + table.id + '"]');
+  var group = document.querySelector('select.group[data-table="' + table.id + '"]');
+  var q = box ? box.value.toLowerCase() : '', g = group ? group.value : '';
+  table.querySelectorAll('tbody tr').forEach(function (tr) {
+    var text = (tr.textContent + ' ' + (tr.dataset.aliases || '')).toLowerCase();
+    var hide = text.indexOf(q) === -1 || (g && tr.dataset.group !== g);
+    tr.style.display = hide ? 'none' : '';
+  });
+}
+document.querySelectorAll('input.filter, select.group').forEach(function (control) {
+  var table = document.getElementById(control.dataset.table);
+  control.addEventListener(control.tagName === 'SELECT' ? 'change' : 'input', function () { filterTable(table); });
+});
+
+document.querySelectorAll('time.local').forEach(function (t) {
+  var d = new Date(t.getAttribute('datetime'));
+  if (isNaN(d)) return;
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  var off = -d.getTimezoneOffset(), sign = off < 0 ? '-' : '+', h = Math.floor(Math.abs(off) / 60), m = Math.abs(off) % 60;
+  t.textContent = d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()) + ' ' + two(d.getHours()) + ':' + two(d.getMinutes())
+    + ' (UTC' + (off ? sign + h + (m ? ':' + two(m) : '') : '') + ')';
+});
+</script>
+</body></html>

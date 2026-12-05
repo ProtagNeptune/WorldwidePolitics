@@ -1,0 +1,25 @@
+name: Report an error (English)
+description: A broken link, a wrong quote or date, or a problem with the website. Any language is welcome.
+title: "Error: "
+labels: [error]
+body:
+  - type: markdown
+    attributes:
+      value: "Before you start, read the [methodology](https://protagneptune.github.io/WorldwidePolitics/methodology.html): what counts as a promise, and how statuses and scores work."
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page's address, or the promise ID shown at the bottom of its page.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: What you saw, and what it should be.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that show the correct information, if any. One per line.

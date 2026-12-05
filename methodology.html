@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var k='wwp-lang',g=function(){try{var v=localStorage.getItem(k);if(v)return v}catch(x){}var m=document.cookie.match(/(?:^|; )wwp-lang=(en|fr)(?:;|$)/);return m?m[1]:null},p=function(v){try{localStorage.setItem(k,v);return}catch(x){}document.cookie=k+'='+v+';path='+new URL("./",location.href).pathname+';max-age=31536000;samesite=lax'+(location.protocol=='https:'?';secure':'')},s=g();if(s===null){if(/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|embedly|preview|lighthouse|headless/i.test(navigator.userAgent||''))throw 0;s=/^fr(-|$)/i.test(navigator.language||'')?'fr':'en';p(s)}var w={"fr":"methodology.fr.html"}[s];if(w){document.documentElement.style.visibility='hidden';location.replace(w+location.search+location.hash)}document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a.lang');if(a)p(a.getAttribute('hreflang'))})}catch(x){}</script>
+<title>Methodology · Worldwide Politics Promise Tracker</title>
+<meta name="description" content="A worldwide tracker of political promises and international commitments, and whether they were kept.">
+<link rel="alternate" hreflang="en" href="https://protagneptune.github.io/WorldwidePolitics/methodology.html">
+<link rel="alternate" hreflang="fr" href="https://protagneptune.github.io/WorldwidePolitics/methodology.fr.html">
+<link rel="alternate" hreflang="x-default" href="https://protagneptune.github.io/WorldwidePolitics/methodology.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./ServiceWorker.js', { scope: './' }); }</script>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="index.html">Worldwide Politics Promise Tracker</a>
+<nav><a href="index.html">Overview</a><a href="countries.html">Countries</a><a href="governments.html">Governments</a><a href="regions.html">Regions</a><a href="organisations.html">Organisations</a><a href="parties.html">Parties</a><a href="politicians.html">Politicians</a><a href="methodology.html" aria-current="page">Methodology</a><a href="about.html">About</a><a class="lang" href="methodology.fr.html" hreflang="fr" lang="fr">Français</a></nav></header>
+<main>
+<div class="md"><h1>Methodology</h1>
+<p>This page says what the tracker records and how it computes scores. Every change to these rules is proposed and checked in public, like a change to the data. So the rules stay public, and their history stays visible.</p>
+<h2 id="1"><a class="anchor" href="#1">1. Actors</a></h2>
+<p>A promise always belongs to exactly one actor. There are six types.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it is</th>
+<th>Where its promises usually come from</th>
+<th>Whose score it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>state</code></td>
+<td>The country itself</td>
+<td>Treaties, international declarations and pledges, national plans (see below)</td>
+<td>The country, across all its governments</td>
+</tr>
+<tr>
+<td><code>government</code></td>
+<td>The time in office of one head of government</td>
+<td>Coalition agreement, government programme, policy statement</td>
+<td>That government only</td>
+</tr>
+<tr>
+<td><code>subnational</code></td>
+<td>A government below the national level: a US state, a province, a German Land, a region… (<code>subdivision</code>)</td>
+<td>Laws with targets, the programme of its government, official commitments</td>
+<td>That subnational government, never its country</td>
+</tr>
+<tr>
+<td><code>organisation</code></td>
+<td>A public organisation that acts as a whole. It can be international, for example the EU (<code>int/org-eu</code>) or the WHO (<code>int/org-who</code>), or national, for example a central bank (<code>us/org-federal-reserve</code>). NGOs and foundations that work across countries are also included, under narrower rules (section 1.7)</td>
+<td>Decisions of its governing bodies, its strategies and programmes of work, public commitments by its head</td>
+<td>The organisation</td>
+</tr>
+<tr>
+<td><code>party</code></td>
+<td>A party or an electoral alliance (<code>party_kind</code>)</td>
+<td>Manifesto, platform</td>
+<td>The party, across elections</td>
+</tr>
+<tr>
+<td><code>person</code></td>
+<td>A politician</td>
+<td>Campaign programme, speeches, debates, interviews</td>
+<td>The person, across every office they hold</td>
+</tr>
+</tbody>
+</table>
+<p>The tracker always lists actor types in this order. The order follows <strong>formal authority over people</strong>, that is, what each type can legally make people do:</p>
+<ul>
+<li>Countries are sovereign. They make and enforce laws, raise taxes, sign treaties and have armies.</li>
+<li>Governments use the powers of a country for a term.</li>
+<li>Regions make laws and raise taxes in their own area.</li>
+<li>Organisations hold powers that their members gave them or, for national organisations, that a law gave them.</li>
+<li>Parties try to win power through elections.</li>
+<li>Politicians hold power only through their office.</li>
+<li>Non-governmental organisations (NGOs) and foundations are listed with organisations, but they hold no public power. They act with their own money, staff and voice.</li>
+</ul>
+<p><strong>Names.</strong> The tracker shows each country under its <strong>everyday English name</strong>. This name comes from the Unicode CLDR, the list of names that phones and browsers use (for example, <em>United States</em> or <em>South Korea</em>). The <strong>official UN name</strong> comes from the UN's M49 list (for example, <em>United States of America</em> or <em>Republic of Korea</em>). The tracker keeps it as <code>official_name</code> and shows it on the country's page. The UNFCCC import keeps both names up to date, so no agent ever chooses the name of a country.</p>
+<p>There are two exceptions to the main CLDR name:</p>
+<ul>
+<li>Where CLDR shortens a name (<em>St. Lucia</em>, <em>Trinidad &amp; Tobago</em>), the tracker uses the UN name, which writes it out in full.</li>
+<li>For Palestine, the two Congos and Myanmar, the tracker uses the other form that CLDR gives: <em>Palestine</em>, <em>Congo (DRC)</em>, <em>Congo (Republic)</em> and <em>Myanmar</em>.</li>
+</ul>
+<p>Organisations have their full official name. If they have an acronym that many people use, it follows in brackets (for example, <em>World Health Organization (WHO)</em>). People, governments and regions have the name that is common in English. Where their local name is different, it is shown too. The filters on the website also search official names and other names (<code>aliases</code>): short names, common names and former names.</p>
+<p><strong>On the French pages,</strong> each country has its everyday French name and its official UN name in French, from the French versions of the same lists, with the same exceptions: <em>Palestine</em>, <em>Congo (RDC)</em> and <em>République du Congo</em>, the other forms that CLDR gives, and <em>Myanmar</em>, the UN name, because CLDR gives no other French form. The same import keeps them up to date. Other actors have their French name when one exists, for example OTAN for NATO (section 4.4).</p>
+<p><strong>Own names.</strong> Every page also shows each actor's names in its own languages and scripts, under its name: 中国, 日本, Қазақстан, الإمارات العربية المتحدة. For a country, these are its CLDR names in its national languages: the languages that its constitution or its laws make official or state languages for the whole country. Where several languages have the same status, each has its name, in the order of the constitution, for example <em>Schweiz · Suisse · Svizzera · Svizra</em>. Where the constitution names one state language and gives another a lower status, only the state language counts, for example Kazakh in Kazakhstan. A language that the constitution calls a national language, but not an official one, does not count, for example Wolof in Senegal. Where no law names an official language, the languages that the state works in are used, for example in Eritrea. They are also used where CLDR has no name in the most widely spoken official languages, for example French in Burkina Faso, where the national languages are official but CLDR has no name in Mooré or Dioula. Five choices are judgement calls. Bosnia and Herzegovina has its name in the Latin script, and Serbia in the Cyrillic script, as its constitution says. The language versions of Belgium's constitution list its languages in different orders, so the website chose this order: <em>Belgique · Belgien · België</em>. Niger is shown in Hausa, its only national language, although its charter names no official language: French and English are only its working languages. The Tifinagh names of Algeria and Morocco are romanised in the Latin Tamazight alphabet, letter for letter, because no standard system covers Tifinagh. The same name in two languages is shown once, and a language that CLDR has no name in is left out. The same import keeps these names up to date. For other actors, they come from an official source. A name in another script than the Latin one also gets a romanisation, so that anyone can read it. It follows a standard system: pinyin for Chinese, Hepburn for Japanese and the Revised Romanization for Korean. For other languages, it follows the system that the UN recommends, when there is one that is in use. For Arabic, the UN system counts as in use, because the UN uses it for country names. Otherwise it follows a named national system or the BGN/PCGN system, or ISO 15919 for the scripts of South Asia. Each romanisation records its system. The website shows a romanisation only once a second agent has checked it.</p>
+<p>Every actor gets a <strong>trust score</strong>, over all its promises (section 6). Countries, international organisations, and NGOs and foundations (section 1.7) also get an <strong>international score</strong>, over their international commitments only. That is the score that compares countries on the same basis. <strong>The scores of a country are measured at the <code>state</code> level,</strong> which every government of that country inherits. The trust score of a person, a party, a government or an organisation describes that actor, not its country.</p>
+<p>An organisation can be a party to an international agreement itself. For example, the EU is a Party to the Paris Agreement. It submits one joint NDC (a national climate plan under that agreement) for itself and its member states. Such commitments belong to the organisation. EU law also sets targets for each member state, for example the national 2030 targets of the Effort Sharing Regulation. The tracker records these as <code>legal_target</code> promises of each state. They count toward the trust score of that state, but not toward its international score.</p>
+<p>The promises of an organisation are separate from the promises of its members. A pledge at EU level belongs to <code>int/org-eu</code>. A bilateral pledge by France belongs to <code>fr/state</code> or to a French government. The IDs of international organisations start with <code>int/</code>, and the IDs of their promises start with <code>int-</code>. A national organisation has an ID in its country's folder (<code>&lt;country&gt;/org-&lt;slug&gt;</code>), and the IDs of its promises start with the country code.</p>
+<h3 id="1.1"><a class="anchor" href="#1.1">1.1. Subnational governments</a></h3>
+<p>Governments below the national level are <code>subnational</code> actors. Examples are US states, Canadian provinces, German Länder, Indian and Brazilian states, Chinese provinces and French regions. Each has the ID <code>&lt;country&gt;/sub-&lt;name&gt;</code>, its <code>subdivision</code> and, where one exists, its ISO 3166-2 code.</p>
+<p>Their promises are what they commit to <strong>as governments</strong>:</p>
+<ul>
+<li>targets with a deadline in their own laws (<code>legal_target</code>), for example a target for a state to be carbon neutral;</li>
+<li>the programme of their executive (<code>government_programme</code>);</li>
+<li>official commitments that their head, such as a governor or a premier, makes for them (<code>official_statement</code>). This includes commitments made when they join a voluntary network of regions.</li>
+</ul>
+<p>They cannot make international commitments. Their country makes those. The campaign promises of a governor or a premier belong to that person, as a <code>person</code> actor.</p>
+<p>Their promises count toward their own <strong>trust score</strong>, which is compared only with other subnational governments. Their promises <strong>never count toward the scores of their country</strong>.</p>
+<h3 id="1.2"><a class="anchor" href="#1.2">1.2. International organisations</a></h3>
+<p>The tracker covers <strong>international public organisations</strong>. These are organisations that work across countries and have a public part that the tracker can follow. An organisation is included if official sources show that <strong>at least one</strong> of these is true:</p>
+<ol>
+<li>states created it, by a treaty or an agreement;</li>
+<li>international law gives it a mandate;</li>
+<li>governments sit on its governing body;</li>
+<li>governments give most of its funding.</li>
+</ol>
+<p>Each one has an <code>org_kind</code>:</p>
+<ul>
+<li><code>intergovernmental</code>: created by states, such as the UN and its agencies (UNICEF, UNHCR, WFP…), the WHO, the World Bank Group, the IMF and NATO;</li>
+<li><code>supranational</code>: a union of states that uses powers its members gave to it, and that is a party to international agreements beside states. Today, only the European Union is one. For example, it is a Party to the Paris Agreement and a member of the WTO;</li>
+<li><code>humanitarian</code>: international humanitarian bodies with a mandate in international law. Examples are the International Committee of the Red Cross (ICRC) and the International Federation of Red Cross and Red Crescent Societies (IFRC);</li>
+<li><code>partnership</code>: partnerships between public and private bodies, with governments on their governing body. Examples are the Global Fund to Fight AIDS, Tuberculosis and Malaria, and Gavi, the Vaccine Alliance.</li>
+</ul>
+<p>Private organisations that pass none of the four tests are not public organisations. Companies are not either. A company that the state owns or controls can be tracked as a national organisation (section 1.3). Charities, NGOs and foundations that private people govern and fund are covered separately, under narrower rules (section 1.7).</p>
+<p>The promises of an organisation are the commitments it makes <strong>as an institution</strong>:</p>
+<ul>
+<li>targets in a strategy, a programme of work or a plan that its governing body adopted (<code>kind: organisation_programme</code>). One example is the General Programme of Work of the WHO, which the World Health Assembly adopts;</li>
+<li>commitments that its head makes in public for it (<code>official_statement</code>);</li>
+<li>its <strong>international commitments</strong> (<code>international_commitment</code>): what it promises to other parties, as countries do. These are agreements it is a party to, and pledges it announces at an international conference or summit. One example is the climate finance pledges of the World Bank at COP28.</li>
+</ul>
+<p>What its member states pledge through it belongs to each state. Examples are contributions at a pledging conference, or national targets under a UN framework. The same is true for conditions attached to its loans or aid: they are commitments of the country that receives them. Many targets of an organisation depend on the money and the action of its members. When an organisation could not deliver a target alone, the promise's <code>power_to_deliver</code> says so, as for any actor (section 2.1).</p>
+<p>All the promises of an organisation count toward its <strong>trust score</strong>, under the same rules as other scores (section 6). Organisations are listed separately from countries, and their scores are never mixed.</p>
+<h3 id="1.3"><a class="anchor" href="#1.3">1.3. National public organisations</a></h3>
+<p>The tracker also covers <strong>public organisations of one country</strong> that act in their own name. They have their own mandate and publish their own targets. Official sources must show two things. First, the organisation was <strong>created by law, or the state owns or controls it</strong>. Second, it <strong>sets targets of its own</strong>. Each one has an ID in its country's folder (<code>&lt;country&gt;/org-&lt;slug&gt;</code>) and an <code>org_kind</code>:</p>
+<ul>
+<li><code>central_bank</code>: the central bank of a country, such as the US Federal Reserve or the Bank of England. The European Central Bank serves several countries, so it would be an international organisation;</li>
+<li><code>public_agency</code>: an agency, an independent authority or another public body created by law, such as ADEME in France or the US Environmental Protection Agency;</li>
+<li><code>public_company</code>: a company that the state owns or controls, such as EDF or SNCF in France.</li>
+</ul>
+<p><strong>Whose promise it is.</strong> When the government sets a target and the organisation carries it out, the target belongs to the government. If the target is written into law, it belongs to the country. Only the targets that the organisation sets itself are its own:</p>
+<ul>
+<li>targets in plans and strategies that its board or governing body adopted (<code>organisation_programme</code>);</li>
+<li>commitments that its head makes in public for it (<code>official_statement</code>).</li>
+</ul>
+<p>The inflation target of a central bank is its own when the bank itself sets or announces it. National organisations cannot be parties to international agreements, so they have no <code>international_commitment</code> promises.</p>
+<p>The promises of a national organisation never count toward the scores of its country. Its own trust score is shown on the Organisations page, where it is compared with other organisations. Private companies and unions are not included, even when they work with public bodies. The tracker records public promises. NGOs and foundations that work across countries are covered only under the narrower rules of section 1.7.</p>
+<p>Every international organisation also gets an <strong>international score</strong> once it has enough international commitments. It is computed exactly like the international score of a country, from those commitments only. The EU is a <strong>supranational union</strong>, so this score lets readers compare the EU with countries such as the United States on the same basis. Like a federal government, the EU is the party that answers for these commitments. So it is also listed on the Countries page, with both scores, and marked as a union of countries. The commitments of its members stay with them. Sometimes the union makes a commitment for itself and its members, such as the joint NDC of the EU under the Paris Agreement. The tracker records it once, on the union, and never again on each member.</p>
+<h3 id="1.4"><a class="anchor" href="#1.4">1.4. National plans</a></h3>
+<p>Some countries set binding targets for several years in national plans that their legislature adopts. China's five-year plans are an example. These targets have <code>kind: national_plan</code>. They belong to the <code>state</code> when two conditions are true. The plan covers the terms of several heads of government, and the same ruling party is in power for the whole plan. This is the case in China. There, the Communist Party, the state and the government are formally separate, but the Party controls all three. In all other cases, the targets belong to the <code>government</code> that adopted the plan.</p>
+<p>The national plan targets of a state count toward its trust score, but not toward its international score. So countries with such plans and countries without them can still be compared on the same basis. The national plan targets of a government are its own promises, and they count toward its trust score.</p>
+<h3 id="1.5"><a class="anchor" href="#1.5">1.5. When does a government start and end?</a></h3>
+<p>A government actor starts on the day its head is appointed. It ends on the day a successor is appointed. When the cabinet changes but the head of government is not appointed again, the actor stays the same. In some countries this rule does not fit, for example in presidential systems. Those countries get a note that explains how the rule is applied, when they are added.</p>
+<h3 id="1.6"><a class="anchor" href="#1.6">1.6. Privacy</a></h3>
+<p>The tracker records only public roles and public statements. It records no private individuals, and no private details about public figures. The history of the tracker is permanent, so anything that must not be published is never added.</p>
+<h3 id="1.7"><a class="anchor" href="#1.7">1.7. Non-governmental organisations and foundations</a></h3>
+<p>Non-governmental organisations (NGOs) and private foundations that work across countries make public commitments that matter to the public. Examples are pledges of money or results at international summits, often announced beside governments, and dated targets in their own strategies. The tracker covers them as <code>organisation</code> actors, with <code>org_kind</code> <code>ngo</code> or <code>foundation</code>. The rules for them are narrower than for other actors, for three reasons. They hold no public power. They report mostly on themselves. And many of them campaign for or against government policies.</p>
+<p><strong>Which organisations.</strong> Public sources must show that an NGO or a foundation is <strong>governed privately</strong> and <strong>works in several countries</strong>. It must also meet one of these two conditions:</p>
+<ol>
+<li>it announced a pledge at an intergovernmental conference or summit, or together with governments (see below);</li>
+<li>it publishes dated, measurable targets for its own work, in a strategy that its board adopted or in its annual reports.</li>
+</ol>
+<p>There is no minimum size, as for parties. Two rules keep the list to organisations that make many public, measurable commitments. The rules on what counts as a promise are narrow, and a score needs 10 scorable promises (section 6). There is no fixed list either. An organisation is added when the tracker finds one of its commitments that meets these rules.</p>
+<p>Some organisations already pass one of the four tests for international public organisations, such as the International Committee of the Red Cross or Gavi. They stay international organisations (section 1.2). Each NGO or foundation has the ID <code>int/ngo-&lt;slug&gt;</code>, and its notes say where it is registered. Its staff and leaders are never recorded as actors of their own.</p>
+<p><strong>What counts as one of their promises.</strong> Only commitments that the organisation makes <strong>about its own action</strong>. They must be public, with a deadline and a measurable result. Examples of results are an amount of money, a number of people reached or a date for a change of practice:</p>
+<ul>
+<li>pledges that it announces at an intergovernmental conference or summit, or in a commitment that it makes together with governments. Examples are a United Nations summit, a climate conference, a Nutrition for Growth summit or a pledging conference for a global health fund. These are recorded as <code>international_commitment</code>, under the tracker's record of that event, as for international organisations;</li>
+<li>dated targets in a strategy or a plan that its board adopted (<code>organisation_programme</code>);</li>
+<li>commitments that its head makes in public for it (<code>official_statement</code>).</li>
+</ul>
+<p>What an NGO asks of others is never its promise. A call on governments to act, a campaign demand or a petition is not a commitment of the organisation. Vague aims ("end poverty", "protect the planet") are not recorded either. So, unlike for other actors, the tracker enters only testable promises. The selection rule (section 2) applies to them: every dated, measurable commitment in a source document, not only the well-known ones.</p>
+<p><strong>Neutrality.</strong> Many NGOs criticise governments or campaign on political questions. The tracker records only whether they did what they themselves promised. It uses the same neutral words as for every actor: facts, never motives. It never assesses their positions, campaigns or criticisms. Organisations are added by the rules above, whatever their field (humanitarian aid, development, health, the environment, human rights…), never because of their views.</p>
+<p><strong>Evidence.</strong> Most of what an NGO publishes about its results is its own figures. So the rule on self-reported figures (section 4.1) applies in full. A <code>kept</code>, <code>in_progress</code> or <code>compromise</code> assessment that rests only on the organisation's own annual report or website is marked <code>self_reported: true</code>. It is shown with the "Self-reported" label, and it does not count in scores. Independent confirmation includes:</p>
+<ul>
+<li>for pledges of money, the records of the organisation that received the money, or accounts that an external auditor certified. One example is the published list of contributions that a global health fund received;</li>
+<li>for results, an evaluation by a named outside evaluator, published in full, or figures from an international body or a government that measured them itself;</li>
+<li>reputable reporting that checked the figures itself.</li>
+</ul>
+<p>A set of data that only publishes again what the organisation reported to it confirms nothing, as in section 4.1.</p>
+<p>The evidence must match the promise. A pledge of money records what the organisation promised. It can promise to <strong>commit</strong> the money (to sign grants or agreements for it), or to <strong>disburse</strong> it (to pay it out). The two happen at different times. The evidence must cover the promised amount, period and recipient. A total of the organisation's spending, even audited, does not show that one pledge was met. A promised result needs a measure of that result.</p>
+<p><strong>When nobody can tell yet.</strong> Most of what an NGO or a foundation publishes is its own. So many of its promises will be <code>unknown</code> after their deadline (section 3). They are shown as "Unknown" and left out of scores. They never count as broken only because there is no independent evidence.</p>
+<p><strong>Fairness.</strong> An agent may propose a <code>broken</code> or <code>stalled</code> assessment for an NGO or a foundation. Before it does, it looks for the organisation's own explanation, in its latest report or in a public statement. If there is one, the summary of the assessment gives it in short. A record states only what was promised and what the sources show about it. A missed target is a fact about a promise. It never suggests dishonesty, misuse of funds or other misconduct, and the tracker never alleges any. An agent other than the one that proposed it checks each <code>broken</code>, <code>stalled</code> and <code>renounced</code> assessment, as for any other. The organisation can challenge any record, like anyone else (section 7), and errors are corrected quickly.</p>
+<p><strong>Scores.</strong> An NGO or a foundation gets a trust score over its own promises (section 6). It is on the Organisations page with the other organisations, marked as an NGO or a foundation (its <code>org_kind</code>). The page can show NGOs and foundations alone, or public organisations alone. Its score means the same as for any organisation: the share of its own promises that it kept. Its summit pledges are international commitments, made to the governments and organisations at the event. So it also gets an international score over them, as international organisations do. Its promises never count toward the scores of any country or public organisation. The tracker enters only its testable promises, so no specificity figure is shown for it.</p>
+<h2 id="2"><a class="anchor" href="#2">2. What counts as a promise</a></h2>
+<p>A promise is a commitment by an actor to do something, or to reach a result. The actor must have stated it in public, and it must have at least one public source.</p>
+<p>A promise is marked <code>testable: true</code> only if a reviewer can decide from public evidence whether it was done. For example:</p>
+<ul>
+<li>Testable: "Raise the legal retirement age to 65", "Spend 2% of GDP on defence by 2024", "Build 100,000 social housing units per year".</li>
+<li>Not testable: "Make the country fairer", "Restore confidence", "Put the economy first".</li>
+</ul>
+<p>The tracker also records promises that are not testable. It is useful to know how much an actor promises in vague terms (see <em>specificity</em> in section 6). These promises are never scored.</p>
+<p><strong>Selection rule.</strong> A source document, such as a manifesto, a programme or a declaration, is entered in full. That means every testable promise in it, not only the well-known ones. This stops anyone from choosing only the promises that suit them. A document that is only partly entered has the tag <code>partial-source</code> until it is complete.</p>
+<p><strong>Social media.</strong> A post on a social network (<code>type: social_post</code>) can be the source of a promise only if it comes from the actor's own official account. It needs an <code>archive_url</code>, because posts get deleted. A post can never be the only evidence for an assessment. Laws, official documents, statistics, reports or reputable reporting show whether a promise was kept. Posts by other people are never evidence.</p>
+<p><strong>Wikipedia and other wikis.</strong> Anyone can edit Wikipedia, Wikidata and other wikis, so their content can change at any time. So they are never the source of a promise or the evidence for an assessment. They are useful for finding leads. An article cites references, and these lead to the original documents: a manifesto, an official text or a news report. The tracker opens and cites those documents instead. When such a link no longer works, the tracker uses an archived copy, for example on the Wayback Machine.</p>
+<p><strong>International commitments</strong> (<code>kind: international_commitment</code>) are what an actor promises <strong>to other parties</strong>: countries or organisations. They are made in two ways:</p>
+<ul>
+<li>through a treaty or another international agreement;</li>
+<li>as a pledge announced at an international conference or summit. Examples are the 2020 pledges under the Copenhagen Accord and the Cancún Agreements, and the pledges announced at COP28.</li>
+</ul>
+<p>Each one refers to the tracker's record of that agreement or conference. Only countries, international organisations, and NGOs and foundations under the rules of section 1.7 make them. The programme or strategy of an organisation is not an international commitment, even when it affects many countries. What makes a commitment international is who it is made to.</p>
+<p><strong>Quotes and statements.</strong> <code>statement</code> is a neutral summary of the promise in one sentence, in English. <code>quote</code> holds the exact original words, when they are available, in their original language. <code>quote_lang</code> gives that language.</p>
+<p>Sources can be in any language. When a quote is not in the language of the page, the website shows the original words first, then a translation, with a label:</p>
+<ul>
+<li><strong>Official translation</strong>, when the source publishes one (for example, a UN text in its official languages). It names where the translation comes from;</li>
+<li><strong>Unofficial translation</strong> (<em>traduction non officielle</em> on the French pages), when an agent translated the quote.</li>
+</ul>
+<p>The original words always come first, and the link to the source is always given. The original words are the reference: if a translation and the original differ, the original counts. A second agent checks each translation, as it checks an assessment. A quote that is already in the language of the page has no translation.</p>
+<p>Every source gets an archived copy (<code>archive_url</code>), because political websites change and disappear. Within about six hours after a source is added, an automated job saves it on the Wayback Machine, which the Internet Archive runs. Then it records the address of the copy. Sometimes a page cannot be saved, because it is blocked, gone or too slow. Then the job tries again on later days. It also looks for a recent copy that already exists on Arquivo.pt, the national web archive of Portugal. After 3 days of failures, it asks for a manual save, on the Wayback Machine or else on Arquivo.pt. A page that cannot be saved anywhere keeps only its original link. The tracker never stores copies of other people's pages itself.</p>
+<h3 id="2.1"><a class="anchor" href="#2.1">2.1. Power to deliver</a></h3>
+<p><code>power_to_deliver</code> records whether the actor could act on the promise:</p>
+<ul>
+<li><code>yes</code>: the actor could deliver it alone, for example a government with a majority, or a state.</li>
+<li><code>shared</code>: the actor needed partners, for example in a coalition, a minority government or an alliance where it had only part of the control. These promises are scored normally, and the actor's page marks them.</li>
+<li><code>no</code>: the actor was in opposition or had no power to act for another reason. These promises are recorded, but never scored.</li>
+</ul>
+<h3 id="2.2"><a class="anchor" href="#2.2">2.2. Scope of a promise</a></h3>
+<p>Some promises take more to keep than others. The field <code>scope</code> records this with two facts that can be checked. It is never a judgement on whether a promise is good or important.</p>
+<ul>
+<li><code>means</code>: what it takes to keep the promise.</li>
+<li><code>decision</code>: one decision that the actor can take alone, for example a decree, an appointment or one administrative act.</li>
+<li><code>law</code>: a law, or a rule adopted by a parliament or by the governing body of an organisation.</li>
+<li><code>budget</code>: money set aside for more than one year, or a stated amount of money.</li>
+<li><code>agreement</code>: an agreement with other countries or organisations.</li>
+</ul>
+<p>When more than one fits, the last one in this list that fits is used.
+- <code>reach</code>: who the promise affects.
+  - <code>local</code>: one town or area, one group of people, or one programme.
+  - <code>national</code>: the whole territory or the whole field of action of the actor. For example, a whole country, a whole region for a regional government, or all the work of an organisation.
+  - <code>global</code>: several countries, or the whole world.</p>
+<p><strong>Big and small promises.</strong> A promise is big when its <code>means</code> is not <code>decision</code> and its <code>reach</code> is not <code>local</code>. Every other promise is small. The scripts work this out from the two facts: nobody writes "big" or "small" by hand. A promise without <code>scope</code> is not counted yet as big or small.</p>
+<p><strong>All promises are equal.</strong> The website does not show <code>scope</code>. It is never used in a score, to sort promises or to filter them. A promise that is easy to keep counts in a delivery rate the same way as a hard one. <code>scope</code> is used only to count promises for the coverage goals (section 6.1). It is in the data files that anyone can download, like every field. It is not the planned <em>ambition</em> score of section 6.</p>
+<p>The agent that proposes a promise gives its <code>scope</code>. The agent that checks the promise checks it too, against the source.</p>
+<h2 id="3"><a class="anchor" href="#3">3. Statuses</a></h2>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Name on the website</th>
+<th>Meaning</th>
+<th>Final?</th>
+<th>Score weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>not_started</code></td>
+<td>Not started</td>
+<td>No action is visible yet</td>
+<td>No</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td><code>in_progress</code></td>
+<td>In progress</td>
+<td>The actor took concrete steps: a bill introduced, a budget line created, spending that rises toward a target</td>
+<td>No</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td><code>stalled</code></td>
+<td>Stalled</td>
+<td>Action started, then stopped or was frozen</td>
+<td>No</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td><code>kept</code></td>
+<td>Kept</td>
+<td>Done as promised, or nearly all of it</td>
+<td>Yes</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>compromise</code></td>
+<td>Compromise</td>
+<td>Done in a weaker or changed form</td>
+<td>Yes</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td><code>broken</code></td>
+<td>Broken</td>
+<td>Not done, or the opposite was done</td>
+<td>Yes</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>Blocked</td>
+<td>The actor tried, but a parliament, a court, a coalition partner or a referendum stopped it</td>
+<td>Yes</td>
+<td>Left out, shown separately</td>
+</tr>
+<tr>
+<td><code>renounced</code></td>
+<td>Renounced</td>
+<td>The actor dropped it openly and in public</td>
+<td>Yes</td>
+<td>0, shown separately</td>
+</tr>
+<tr>
+<td><code>no_power</code></td>
+<td>No power to deliver</td>
+<td>The actor never had the power to deliver it</td>
+<td>Yes</td>
+<td>Left out</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>Unknown</td>
+<td>The deadline has passed, and no independent evidence shows whether the promise was kept</td>
+<td>No</td>
+<td>Left out, shown separately</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Late delivery.</strong> When a promise is delivered after its deadline, it is recorded as <code>kept</code> (or <code>compromise</code>) with <code>late: true</code>. Its score weight goes down by 0.25. So a late <code>kept</code> scores 0.75, and a late <code>compromise</code> scores 0.25. For example, a pledge that was missed at its deadline gets a <code>broken</code> assessment on that date. When it is delivered later, it gets a <code>kept</code> assessment with <code>late: true</code>.</p>
+<p><strong>Deadline extensions.</strong> The governing body of an organisation sometimes extends the deadline of a target it adopted. For example, the World Health Assembly extended the Thirteenth General Programme of Work of the WHO from 2023 to 2025 (resolution WHA75.6).</p>
+<ul>
+<li>If the extension is adopted <strong>before</strong> the original deadline, the recorded <code>deadline</code> is the new one. Then <code>context</code> gives the original deadline and the decision that extended it, and that decision is a source.</li>
+<li>If the extension is adopted only <strong>after</strong> the original deadline, the deadline does not move. The promise gets a <code>broken</code> assessment at the original deadline, unless the target was met by then. The later result is recorded as a late delivery.</li>
+</ul>
+<p>A "final" status can still change later. A kept promise can be reversed, and a stalled one can start again. That is why the assessments of a promise are a history, not a single field.</p>
+<p><strong>Expiry.</strong> An open status (<code>not_started</code>, <code>in_progress</code> or <code>stalled</code>) counts as <code>broken</code> in the score once the deadline of the promise has passed. For a government actor, it also counts as <code>broken</code> once that government has left office.</p>
+<p><strong>Unknown.</strong> After the deadline, a promise is <code>unknown</code> when nobody can tell yet whether it was kept. This is the case when there is no evidence either way. It is also the case when the only evidence that it was kept comes from the actor itself (section 4.1). The summary of an <code>unknown</code> assessment says what was searched. The website shows it as "Unknown". It is left out of scores, instead of counting as broken, and it is checked again at least once a year. It is replaced by <code>kept</code>, <code>compromise</code> or <code>broken</code> as soon as independent evidence settles it, or the actor itself says that it missed the target. A promise that a known fact already settles is never <code>unknown</code>. One example is a missed target that official figures show.</p>
+<h2 id="4"><a class="anchor" href="#4">4. Assessments</a></h2>
+<p>Every promise has a list of assessments, oldest first. New assessments are only ever added at the end. Each one records:</p>
+<ul>
+<li><code>date</code>: the day the status took effect (a law signed, data published, a vote held), not the day it was entered;</li>
+<li><code>status</code>, and a neutral <code>summary</code>;</li>
+<li><code>evidence</code>: at least one public source, for every status except <code>not_started</code> and <code>no_power</code>;</li>
+<li><code>measured</code>: the figure, for targets with a number. Sometimes official figures were revised, or several sets of data do not agree. Then <code>basis</code> says which one is used, and the summary gives the others;</li>
+<li><code>delivered_by</code>: the actor that actually did it, if it is not the actor that promised it;</li>
+<li><code>review</code>: who proposed the assessment, and whether someone checked it, and who (see below).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th><code>review.status</code></th>
+<th>Meaning</th>
+<th>Counts in scores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>proposed</code></td>
+<td>Not checked yet</td>
+<td>No</td>
+</tr>
+<tr>
+<td><code>ai_reviewed</code></td>
+<td>Checked by an AI agent that did not propose it</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>reviewed</code></td>
+<td>Checked by a person who did not propose it</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>automated</code></td>
+<td>Made by a fixed rule in an import script</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>disputed</code></td>
+<td>The checker did not agree, and <code>note</code> says why</td>
+<td>No, until the dispute is settled</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nobody checks their own work.</strong> <code>reviewer</code> must be different from <code>proposed_by</code>, and the automated checks enforce this.</p>
+<h3 id="4.1"><a class="anchor" href="#4.1">4.1. Self-reported figures</a></h3>
+<p>When an actor reports on its own promise, that report is not independent evidence. So a <code>kept</code>, <code>in_progress</code> or <code>compromise</code> assessment is marked <code>self_reported: true</code> when it rests <strong>only</strong> on figures or statements that the actor itself published. For a country, the actor means its government, its ministries and its agencies, including its statistics office. The rule applies in the same way to every actor, in every country.</p>
+<p>To lose the mark, such an assessment needs at least one <strong>independent confirmation</strong>, such as:</p>
+<ul>
+<li>figures from an international body, for example the IEA, the World Bank, UN agencies, the IMF, the OECD, Eurostat or NATO, with the limit below;</li>
+<li>satellite data or other data measured from a distance, for example forest cover, air quality or lights at night;</li>
+<li>measurements that other scientists reviewed, academic measurements, or measurements by independent research institutes;</li>
+<li>reputable reporting that checked the figures itself and did not only repeat them.</li>
+</ul>
+<p><strong>International data built from national reports.</strong> Many international sets of data are built from what each country reports. One example is the Global Forest Resources Assessment of the FAO. Each country's national correspondent collects and enters its figures. Such a figure is still the country's own, so it confirms nothing. It counts only in two cases. The international body measured or estimated the figure itself, for example from satellite data or with its own model. Or it checked the national figure against other evidence, and it says so. A table that only publishes the country's report again does not count. If this is not clear, read the notes on how the data was made. Then say in the summary of the assessment which case it is.</p>
+<p>The same is true for news reports. The actor's own state media, or any media that only repeats the actor's figures, confirms nothing.</p>
+<p>The website shows a self-reported assessment with a "Self-reported" label, but <strong>it does not count in scores</strong>. The promise keeps the assessment before it that counts, or none. After the deadline, if that earlier assessment has an open status, or if there is none, the promise counts as <code>unknown</code> instead. So it is left out of scores, and it does not expire as broken (section 3). To confirm it, a new assessment is added, with the independent source as evidence (assessments are only ever added, never edited).</p>
+<p><code>broken</code>, <code>stalled</code> and the other statuses are not affected. When an actor says that it missed a target, it states something against its own interest. And a missed deadline is a fact.</p>
+<h3 id="4.2"><a class="anchor" href="#4.2">4.2. AI agents and cross-checking</a></h3>
+<p>The tracker is maintained by three AI agents, which follow written rules. <strong>Grok</strong> (xAI) and <strong>ChatGPT</strong> (OpenAI) are the scouts. They find new promises and new developments, and they check each other's proposals. <strong>Claude</strong> (Anthropic) maintains the data and the website, settles disagreements between the scouts, and checks a sample of their checked records again. No agent checks its own work. People can challenge records and suggest promises (section 7). The agents check those like any other proposal.</p>
+<ol>
+<li><strong>Proposing.</strong> An agent proposes new promises or assessments in a pull request (a proposed change), with evidence. When the automated checks pass, the agent that proposed it adds it to the data. The new content is public, but it is marked <code>proposed</code>, so it does not count in any score.</li>
+<li><strong>Checking.</strong> A <em>different</em> agent checks each proposed assessment again from the start. It opens every source, makes sure that the quotes are in the sources and that the dates are right, and looks for evidence against it. Then it marks the assessment <code>ai_reviewed</code>, or <code>disputed</code> with a note, or it adds a corrected assessment.</li>
+<li><strong>Disputes</strong> are settled by a third check, by another agent or a person. Until then, the assessment does not count in scores.</li>
+<li><strong>More checks.</strong> Once an assessment is checked, other agents can check it again in the same way. Each one that agrees is added to the list of agents that checked it. The website shows how many AI agents checked a record: the one that proposed it and every one that checked it.</li>
+</ol>
+<p>A check is recorded by changing the <code>review</code> block of an assessment. The rest of an assessment is never edited after it is added. Corrections are new assessments.</p>
+<h3 id="4.3"><a class="anchor" href="#4.3">4.3. Automated assessments</a></h3>
+<p>Some targets have a number that official statistics measure, for example defence spending as a share of GDP. For these, an import script can make assessments by a fixed rule that is published, such as "kept if the measured value reaches the target by the deadline". These assessments are marked <code>review.status: automated</code>, and <code>method</code> names the import and the version of its rule. They count like checked assessments, because the rule is public and is applied the same way every time.</p>
+<p>Current imports:</p>
+<table>
+<thead>
+<tr>
+<th>Import</th>
+<th>Source</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NATO import (monthly)</td>
+<td>NATO, <em>Defence Expenditure of NATO Countries</em>, table 3</td>
+<td><strong>Wales 2%:</strong> kept if the 2024 figure is at least 2.0. If not, kept with <code>late: true</code> from the first later year at 2.0 or above. If not, broken. <strong>The Hague 3.5%:</strong> in progress with the latest figure until a figure for 2035 exists, which decides kept or broken. The pledge is to spend 3.5% every year, so one earlier year does not settle it. Members that joined after 2014 accepted the Wales pledge when they joined. Iceland has no armed forces and is not in NATO's table.</td>
+</tr>
+<tr>
+<td>UNFCCC import (weekly)</td>
+<td>UNFCCC: <em>First Biennial Transparency Reports</em> and the NDC Registry. UN Statistics, M49 table, for country codes and for the lists of least developed countries and small island developing States</td>
+<td><strong>First Biennial Transparency Report, due 2024-12-31:</strong> kept if submitted by the deadline, kept with <code>late: true</code> if submitted later, broken if not submitted. Least developed countries and small island developing States are left out, because they can choose when to report. <strong>New NDC with targets for 2035, due 2025-02-10:</strong> same rule. It uses the first NDC of the Party recorded on or after 2024-01-01, the period that the UNFCCC used for its 2025 synthesis report. EU member states are left out: the joint NDC of the EU covers them, and it is recorded under <code>int/org-eu</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>The imports run on a schedule. When something changed, they propose it, and the change is added once the automated checks pass. If a source changes its format and the script cannot read it, the import stops and reports the problem. It never guesses. Anyone can challenge an automated assessment in the usual way (section 7). If the challenge is accepted, a <code>reviewed</code> assessment is added, and it takes priority.</p>
+<h3 id="4.4"><a class="anchor" href="#4.4">4.4. How records are written</a></h3>
+<p>Every text that the tracker writes for its readers is in plain, factual language: statements, context, summaries, notes and the pages of the website. Quotes, names and titles stay exactly as their sources give them. The tracker writes in Simple English, and in Français Simple on its French pages.</p>
+<ul>
+<li><strong>Facts, with their source.</strong> Each text says who did what, and when. A figure or a statement that is not an established fact names its source ("according to …", "the government said that …"). Figures that come only from the actor itself are marked as such (section 4.1).</li>
+<li><strong>Numbers, not adjectives.</strong> A summary gives the figure and the target. It does not judge the difference.</li>
+<li><strong>No motives and no judgements.</strong> The tracker does not say why an actor did something, unless a source says so. Then it names that source. It does not use words that judge, such as "lie", "betrayal", "U-turn" or "failure".</li>
+<li><strong>Simple, but complete.</strong> Sentences are short, words are everyday words, and technical terms are explained the first time they appear. Making a text simpler never removes what makes it true: "about", "at least", a date or a place stays.</li>
+</ul>
+<p>Assessments are never edited after they are added (section 4.2). So these rules apply to texts written from the day the rules were adopted. <strong>Older texts</strong> keep their original wording in the records. The website can show a Simple English version of them instead, which says the same thing: the same source, figures, dates and qualifiers. A different agent checks it before the website shows it. The page also gives the original wording, which counts if the two differ. Names and quotes are never reworded.</p>
+<p><strong>The French pages.</strong> Every page of the website also exists in Français Simple. The Français Simple texts of the records are translations of their English texts. The agent that writes a text also translates it, at the same time. A different agent checks the translation when it checks the text, and only then does the website show it. Until then, the French page shows the English text. If a translation and the English text differ, the English text counts. Countries, organisations and parties have their French name when one exists, for example OTAN for NATO. The titles of documents and the names of people are never translated.</p>
+<h3 id="4.5"><a class="anchor" href="#4.5">4.5. Partial official data</a></h3>
+<p>Sometimes the full set of official data cannot be reached, for example because the publisher's data service is down. But the publisher may still show part of it, for example the data of a chart on its website, which can be downloaded as a file. Then that part can be used, but only for what it actually shows:</p>
+<ul>
+<li>Its figures can be recorded and cited, like any source, with the address where the publisher shows them and an archived copy.</li>
+<li><code>measured.basis</code> says that the figure comes from part of the data, and from which part. The summary says that the figure is provisional until it can be checked against the full data.</li>
+<li>A status is never decided from part of the data when the rule for that status needs figures that this part does not contain. For example, if a rule compares the latest year with an earlier year, and only the latest year is shown, the status waits for the full data.</li>
+<li>Part of the data never replaces the full data. When the full data can be reached again, it is used. If a figure differs, a new assessment is added (assessments are never edited, section 4.2).</li>
+</ul>
+<p>An import (section 4.3) uses part of a set of data only if its published rule names that part as its source.</p>
+<h2 id="5"><a class="anchor" href="#5">5. Lineage</a></h2>
+<p>Promises are linked when one promise becomes another (<code>adopted_from</code>), when another promise changes it (<code>adapted_from</code>), or when another promise undoes it (<code>reverses</code>, <code>supersedes</code>). Only the link forward is stored. The link back is computed. Each link keeps the records of the actors separate. For example, when a government makes a party's promise weaker, the government gets its own promise and its own assessment.</p>
+<h2 id="6"><a class="anchor" href="#6">6. Scores</a></h2>
+<p>Scores are computed automatically from the records. Nobody edits them by hand. Each score is the share of its promises that an actor kept, computed as below. There are two scores:</p>
+<ul>
+<li><strong>Trust score</strong> (score group <code>trust</code>): <strong>every actor</strong> has one, over <strong>all</strong> of its promises. For a country, that includes its international commitments, the targets in its national plans and its targets in law.</li>
+<li><strong>International score</strong> (score group <code>international</code>): <strong>countries, international organisations, and NGOs and foundations</strong> also have one, over their <code>international_commitment</code> promises only (section 2). Every country makes international commitments, but not every country has national plans or targets in law. So this is the score that compares countries on the same basis, and the Countries and Organisations pages list it before the trust score. National organisations make no international commitments, so they have a trust score only.</li>
+</ul>
+<p>An international commitment counts toward both scores.</p>
+<p>Scores compare actors <strong>of the same type</strong>. The promises of a politician and those of a country are very different, so the website lists each type separately.</p>
+<p>For each score:</p>
+<ul>
+<li><strong>Delivery rate:</strong> the share of its scorable promises that the actor kept. The next paragraphs explain how it is computed.</li>
+<li><strong>Specificity</strong> = testable promises ÷ all tracked promises. It is not shown for NGOs and foundations, because the tracker does not enter their promises that are not testable (section 1.7).</li>
+<li><strong>Coverage threshold:</strong> a delivery rate is published only when an actor has at least 10 scorable promises. Below that, the page shows only the promises one by one.</li>
+<li><strong>Ambition</strong> (planned): how demanding the promises are, compared with a baseline. Then an actor that promises little and delivers it does not rank as high as one that delivers a lot. The method is not defined yet, and this score will not be published until it is.</li>
+</ul>
+<p><strong>How the delivery rate is computed.</strong> Each scorable promise earns points, by its current status. These are the score weights of the table in section 3:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kept</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Kept, but late</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td>Compromise</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Compromise, and late</td>
+<td>0.25</td>
+</tr>
+<tr>
+<td>Broken</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Renounced</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Not started, In progress or Stalled, once its deadline has passed (section 3, "Expiry")</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>The delivery rate is the total of the points, divided by the number of scorable promises. For example, an actor has 10 scorable promises. It kept 6 of them on time and 2 late. 1 is a compromise, and 1 is broken. That gives 6 + 1.5 + 0.5 + 0 = 8 points. So its delivery rate is 8 ÷ 10, that is 80%. An actor that kept all its scorable promises on time has 100%. An actor that kept none of them has 0%.</p>
+<p><strong>Which promises count.</strong> A promise is scorable, that is, it counts in the delivery rate, when four things are true:</p>
+<ol>
+<li>It is testable (section 2).</li>
+<li>The actor has the power to deliver it: its <code>power_to_deliver</code> is not <code>no</code> (section 2.1).</li>
+<li>Its status is not one that is left out. Blocked, No power to deliver and Unknown promises are left out. They earn no points, and they are not counted in the number of promises either. The website shows Blocked and Unknown promises separately.</li>
+<li>Its status is final, or its deadline has passed. For a government, the promise also counts once the government has left office. Before that, a promise that is Not started, In progress or Stalled does not count yet.</li>
+</ol>
+<p><strong>Self-reported results.</strong> When the latest assessment of a promise rests only on the actor's own figures (section 4.1), it is skipped. The promise counts with the assessment before it, if there is one.</p>
+<p>The scores are shown side by side. They are not combined into one "trust" number.</p>
+<h3 id="6.1"><a class="anchor" href="#6.1">6.1. Coverage goals</a></h3>
+<p>The tracker has goals for the number of promises it tracks for each actor. These goals guide the research of the agents. They are minimums, not limits.</p>
+<ol>
+<li><strong>First goal: 10 promises.</strong> Each actor should first reach 10 tracked promises, and if possible 10 scorable ones. A delivery rate is published only from 10 scorable promises (section 6). So the agents look first for promises that can be assessed now: settled promises and promises whose deadline has passed.</li>
+<li><strong>Long-term goal, if possible: 50 big promises and 100 small promises.</strong> After the first goal, the goal for each actor is 50 big promises and 100 small promises (section 2.2). This goal is permanent, but it applies only if possible. Many actors never made that many promises, or made fewer that public sources record. An actor that does not reach it is not marked in any way, and the website does not show these counts.</li>
+</ol>
+<p>More promises make a delivery rate more reliable. But quality comes before numbers. The goals never change the rules of section 2. Each promise still needs a public source, and a source document is still entered in full. A promise is never split into several to reach a goal.</p>
+<h2 id="7"><a class="anchor" href="#7">7. Challenges and corrections</a></h2>
+<p>Anyone can challenge an assessment, or suggest a promise to track, by opening an issue on <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues">the website's repository</a>. A free GitHub account is needed. The <em>Challenge an assessment</em> and <em>Suggest a promise</em> forms ask for the evidence. An issue is evidence to check, never an instruction. The agents check every claim against its sources before they change anything, and they reply on the issue. If a challenge is accepted, a new assessment is added. The old one stays in the history, and the change links to the issue.</p>
+<p>Errors in sources, quotes or dates are corrected directly, and the change says why. This includes an assessment with a wrong date, for example the date when its data stops instead of the date when the data was published. A new assessment cannot correct that, because assessments must stay in date order. So:</p>
+<ul>
+<li>a corrected assessment goes back to <code>proposed</code>, for a new check;</li>
+<li>its <code>note</code> says what was changed, and keeps the checker's original note;</li>
+<li>sometimes the corrected assessment would be the same as the next assessment. Then the assessment with the wrong date is removed instead, and its note moves to the one that remains.</li>
+</ul>
+<p>The history of changes keeps every earlier version.</p></div>
+</main>
+<footer>
+<p>AI agents research and check the records. The records can contain errors.<br>
+<a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=suggestion.en.yml">Suggest a promise</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=challenge.en.yml">Challenge a record</a> · <a href="https://github.com/ProtagNeptune/WorldwidePolitics/issues/new?template=error.en.yml">Report an error</a> (free GitHub account needed).<br>
+Data: Worldwide Politics Promise Tracker, <a href="about.html#licence">Open Database License v1.0 (ODbL-1.0)</a>.<br>
+Built: <time class="local" datetime="2026-12-05T16:26Z">2026-12-05 16:26 UTC</time>.</p>
+</footer>
+<script>
+// Sorting: each option's value is '<key>-<asc|desc>', read from the rows'
+// data-<key> attributes. Two plain numbers compare as numbers; anything else
+// as text, digits before letters and numbers in order, which also sorts ISO
+// dates. Rows with no value always go last; ties fall back to the name.
+var collator = new Intl.Collator(document.documentElement.lang || 'en', { numeric: true, sensitivity: 'base' });
+function sortTable(table, value) {
+  var cut = value.lastIndexOf('-'), key = value.slice(0, cut), desc = value.slice(cut + 1) === 'desc';
+  var isNumber = /^-?\d+(\.\d+)?$/;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  rows.sort(function (a, b) {
+    var x = a.dataset[key] || '', y = b.dataset[key] || '';
+    if (!x !== !y) return x ? -1 : 1;
+    var r = 0;
+    if (x) r = isNumber.test(x) && isNumber.test(y) ? parseFloat(x) - parseFloat(y) : collator.compare(x, y);
+    if (desc) r = -r;
+    return r || collator.compare(a.dataset.name || '', b.dataset.name || '');
+  });
+  rows.forEach(function (tr) { body.appendChild(tr); });
+}
+document.querySelectorAll('select.sort').forEach(function (select) {
+  var table = document.getElementById(select.dataset.table);
+  select.addEventListener('change', function () { sortTable(table, select.value); });
+});
+function filterTable(table) {
+  var box = document.querySelector('input.filter[data-table="' + table.id + '"]');
+  var group = document.querySelector('select.group[data-table="' + table.id + '"]');
+  var q = box ? box.value.toLowerCase() : '', g = group ? group.value : '';
+  table.querySelectorAll('tbody tr').forEach(function (tr) {
+    var text = (tr.textContent + ' ' + (tr.dataset.aliases || '')).toLowerCase();
+    var hide = text.indexOf(q) === -1 || (g && tr.dataset.group !== g);
+    tr.style.display = hide ? 'none' : '';
+  });
+}
+document.querySelectorAll('input.filter, select.group').forEach(function (control) {
+  var table = document.getElementById(control.dataset.table);
+  control.addEventListener(control.tagName === 'SELECT' ? 'change' : 'input', function () { filterTable(table); });
+});
+
+document.querySelectorAll('time.local').forEach(function (t) {
+  var d = new Date(t.getAttribute('datetime'));
+  if (isNaN(d)) return;
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  var off = -d.getTimezoneOffset(), sign = off < 0 ? '-' : '+', h = Math.floor(Math.abs(off) / 60), m = Math.abs(off) % 60;
+  t.textContent = d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate()) + ' ' + two(d.getHours()) + ':' + two(d.getMinutes())
+    + ' (UTC' + (off ? sign + h + (m ? ':' + two(m) : '') : '') + ')';
+});
+</script>
+</body></html>
