@@ -1,0 +1,11 @@
+# translation-of: 026bae57b116
+name: Ticket vide (Français)
+description: Tout le reste, par exemple une question, une idée ou un avis. Toutes les langues sont acceptées.
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Votre message
+      description: Écrivez librement. Si cela concerne une fiche, donnez l'adresse de sa page ou son identifiant, et des liens vers vos sources.
+    validations:
+      required: true

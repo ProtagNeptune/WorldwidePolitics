@@ -1,0 +1,49 @@
+name: Challenge an assessment (English)
+description: You think that the status of a promise is wrong or out of date. Any language is welcome.
+title: "Challenge: "
+labels: [challenge]
+body:
+  - type: markdown
+    attributes:
+      value: "Before you start, read the [methodology](https://protagneptune.github.io/WorldwidePolitics/methodology.html): what counts as a promise, and how statuses and scores work."
+  - type: input
+    id: promise
+    attributes:
+      label: Which promise
+      description: The promise page's address, or the promise ID shown at the bottom of its page. Filled in for you when you use the "Challenge it" link on that page.
+    validations:
+      required: true
+  - type: dropdown
+    id: proposed_status
+    attributes:
+      label: Status you think is correct
+      description: The statuses shown on the website. [Section 3 of the methodology](https://protagneptune.github.io/WorldwidePolitics/methodology.html#3) explains them.
+      options:
+        - "Kept: done as promised, or nearly all of it"
+        - "Kept late: done as promised, but after the deadline"
+        - "Compromise: done in a weaker or changed form"
+        - "In progress: the actor took concrete steps, such as a bill introduced or spending that rises toward a target"
+        - "Not started: no action is visible yet"
+        - "Stalled: action started, then stopped or was frozen"
+        - "Broken: not done, or the opposite was done"
+        - "Blocked: the actor tried, but a parliament, court, coalition partner or referendum stopped it"
+        - "Renounced: the actor dropped it openly and in public"
+        - "No power to deliver: the actor never had the power to do it"
+        - "Unknown: the deadline has passed, and no independent source shows whether it was done"
+        - "Not sure: the current status is wrong or out of date, but I do not know which one is right"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why
+      description: Facts only. What happened, and when?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to public sources (official texts, statistics, serious news reporting). One per line.
+    validations:
+      required: true

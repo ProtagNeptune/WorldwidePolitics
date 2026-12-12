@@ -1,0 +1,50 @@
+# translation-of: ccfc9d02dc0e
+name: Contester une évaluation (Français)
+description: Vous pensez que le statut d'une promesse est faux ou dépassé. Toutes les langues sont acceptées.
+title: "Challenge: "
+labels: [challenge]
+body:
+  - type: markdown
+    attributes:
+      value: "Avant de commencer, lisez la [méthodologie](https://protagneptune.github.io/WorldwidePolitics/methodology.fr.html) : ce qui compte comme une promesse, et comment fonctionnent les statuts et les scores."
+  - type: input
+    id: promise
+    attributes:
+      label: Quelle promesse
+      description: L'adresse de la page de la promesse, ou l'identifiant de la promesse affiché en bas de sa page. Il est ajouté pour vous quand vous utilisez le lien « Contestez-la » de cette page.
+    validations:
+      required: true
+  - type: dropdown
+    id: proposed_status
+    attributes:
+      label: Le statut qui vous semble juste
+      description: Les statuts affichés sur le site. La [section 3 de la méthodologie](https://protagneptune.github.io/WorldwidePolitics/methodology.fr.html#3) les explique.
+      options:
+        - "Tenue : faite comme promis, ou presque entièrement"
+        - "Tenue en retard : faite comme promis, mais après l'échéance"
+        - "Tenue en partie : faite sous une forme plus faible ou modifiée"
+        - "En cours : l'acteur a pris des mesures concrètes. Par exemple, un projet de loi a été déposé ou les dépenses ont augmenté et se rapprochent de la cible"
+        - "Pas commencée : aucune action n'est encore visible"
+        - "À l'arrêt : l'action a commencé, puis s'est arrêtée ou a été gelée"
+        - "Non tenue : la promesse n'a pas été tenue, ou l'acteur a fait le contraire"
+        - "Bloquée : l'acteur a essayé, mais un parlement, un tribunal, un partenaire de coalition ou un référendum a empêché l'acteur de tenir sa promesse"
+        - "Abandonnée : l'acteur l'a abandonnée ouvertement et en public"
+        - "Hors de son pouvoir : l'acteur n'a jamais eu le pouvoir de la tenir"
+        - "Inconnue : l'échéance est passée, et aucune source indépendante ne montre si la promesse a été tenue"
+        - "Je ne sais pas : le statut actuel est faux ou dépassé, mais je ne sais pas quel statut est le bon"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Pourquoi
+      description: Des faits seulement. Que s'est-il passé, et quand ?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Preuves
+      description: Des liens vers des sources publiques (textes officiels, statistiques, articles de presse fiables). Un par ligne.
+    validations:
+      required: true

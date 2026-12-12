@@ -1,0 +1,37 @@
+# translation-of: 9ec83c4aecbe
+name: Proposer une promesse (Français)
+description: Une promesse ou un engagement qui mérite d'être suivi, avec une source publique qui indique ce qui a été promis. Toutes les langues sont acceptées.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: "Avant de commencer, lisez la [méthodologie](https://protagneptune.github.io/WorldwidePolitics/methodology.fr.html) : ce qui compte comme une promesse, et comment fonctionnent les statuts et les scores."
+  - type: input
+    id: actor
+    attributes:
+      label: Qui a fait la promesse ou pris l'engagement ?
+      description: Un ou une responsable politique, un parti, un gouvernement, une région, un pays, ou une organisation publique (internationale, ou nationale comme une banque centrale).
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Pays ou organisation
+      description: Par exemple la France, l'Inde, l'UE ou l'ONU.
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Ce qui a été promis
+      description: Les mots exacts si vous les avez, dans la langue d'origine.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Des liens publics où la promesse a été faite. Un par ligne.
+    validations:
+      required: true

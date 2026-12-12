@@ -1,0 +1,36 @@
+name: Suggest a promise (English)
+description: A promise or commitment worth tracking, with the public source where it was made. Any language is welcome.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: "Before you start, read the [methodology](https://protagneptune.github.io/WorldwidePolitics/methodology.html): what counts as a promise, and how statuses and scores work."
+  - type: input
+    id: actor
+    attributes:
+      label: Who made it
+      description: A politician, party, government, region, country, or public organisation (international, or national such as a central bank).
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country or organisation
+      description: For example France, India, the EU or the UN.
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: What was promised
+      description: The exact wording if you have it, in the original language.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public links where the promise was made. One per line.
+    validations:
+      required: true
