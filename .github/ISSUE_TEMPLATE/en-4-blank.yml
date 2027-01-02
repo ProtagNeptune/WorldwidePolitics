@@ -1,0 +1,10 @@
+name: Blank issue (English)
+description: Anything else, such as a question, an idea or feedback. Any language is welcome.
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: Write freely. If it's about a record, give its page's address or ID, and links to your sources.
+    validations:
+      required: true

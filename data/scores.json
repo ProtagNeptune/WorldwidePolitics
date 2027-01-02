@@ -1,0 +1,9972 @@
+{
+ "generated_on": "2027-01-02",
+ "min_scorable": 10,
+ "actors": {
+  "ad/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ae/gov-mohammed-bin-rashid": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 5,
+    "late": 0,
+    "delivery_rate": 0.571,
+    "published": false,
+    "statuses": {
+     "broken": 3,
+     "kept": 4,
+     "unknown": 4
+    }
+   }
+  },
+  "ae/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "af/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "ag/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "al/state": {
+   "international": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 4,
+    "delivery_rate": 0.9,
+    "published": true,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 10
+    }
+   },
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 4,
+    "delivery_rate": 0.9,
+    "published": true,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 10
+    }
+   }
+  },
+  "am/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ao/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ar/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "at/state": {
+   "international": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.8,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 1,
+     "kept": 8,
+     "unknown": 2
+    }
+   }
+  },
+  "at/gov-stocker": {
+   "trust": {
+    "tracked": 20,
+    "testable": 20,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 4,
+    "unreviewed": 2,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 4,
+     "kept": 12,
+     "not_started": 1
+    }
+   }
+  },
+  "au/state": {
+   "international": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 6,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.792,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 5,
+     "unknown": 2
+    }
+   },
+   "trust": {
+    "tracked": 29,
+    "testable": 29,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 15,
+    "self_reported": 16,
+    "late": 1,
+    "delivery_rate": 0.432,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "kept": 5,
+     "renounced": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "az/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ba/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "bb/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "bd/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "be/state": {
+   "international": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.775,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 8
+    }
+   },
+   "trust": {
+    "tracked": 21,
+    "testable": 21,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 3,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.797,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 3,
+     "kept": 13,
+     "unknown": 2
+    }
+   }
+  },
+  "be/gov-de-wever": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.85,
+    "published": true,
+    "statuses": {
+     "compromise": 4,
+     "kept": 11
+    }
+   }
+  },
+  "bf/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "bg/state": {
+   "international": {
+    "tracked": 6,
+    "testable": 6,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.9,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 5
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 2,
+    "delivery_rate": 0.591,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 2,
+     "kept": 7,
+     "unknown": 1
+    }
+   }
+  },
+  "bg/gov-radev": {
+   "trust": {
+    "tracked": 20,
+    "testable": 20,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 1,
+    "unreviewed": 2,
+    "self_reported": 3,
+    "late": 6,
+    "delivery_rate": 0.615,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 9,
+     "unknown": 4
+    }
+   }
+  },
+  "bh/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "bi/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "bj/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "bn/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "bo/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "br/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.273,
+    "published": true,
+    "statuses": {
+     "broken": 8,
+     "kept": 3,
+     "unknown": 1
+    }
+   }
+  },
+  "br/gov-lula-2": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "bs/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "bt/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "bw/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "by/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "bz/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ca/state": {
+   "international": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 2,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 2,
+     "kept": 8,
+     "renounced": 1,
+     "unknown": 3
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 2,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 2,
+     "kept": 8,
+     "renounced": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "ca/party-liberal": {
+   "trust": {
+    "tracked": 270,
+    "testable": 270,
+    "specificity": 1.0,
+    "scorable": 191,
+    "pending": 11,
+    "unreviewed": 56,
+    "self_reported": 65,
+    "late": 7,
+    "delivery_rate": 0.818,
+    "published": true,
+    "statuses": {
+     "broken": 9,
+     "compromise": 34,
+     "in_progress": 9,
+     "kept": 141,
+     "renounced": 7,
+     "stalled": 2,
+     "unknown": 12
+    }
+   }
+  },
+  "ca/party-caq": {
+   "trust": {
+    "tracked": 78,
+    "testable": 78,
+    "specificity": 1.0,
+    "scorable": 54,
+    "pending": 10,
+    "unreviewed": 12,
+    "self_reported": 11,
+    "late": 1,
+    "delivery_rate": 0.792,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 2,
+     "compromise": 8,
+     "in_progress": 9,
+     "kept": 39,
+     "not_started": 1,
+     "renounced": 5,
+     "unknown": 1
+    }
+   }
+  },
+  "ca/party-ontario-pc": {
+   "trust": {
+    "tracked": 30,
+    "testable": 30,
+    "specificity": 1.0,
+    "scorable": 23,
+    "pending": 4,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.609,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "compromise": 4,
+     "in_progress": 4,
+     "kept": 12,
+     "renounced": 2
+    }
+   }
+  },
+  "cd/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "cf/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "cg/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "ch/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ci/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ck/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "cl/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "cm/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "cn/state": {
+   "international": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.886,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 10,
+     "not_started": 1,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 65,
+    "testable": 65,
+    "specificity": 1.0,
+    "scorable": 17,
+    "pending": 4,
+    "unreviewed": 11,
+    "self_reported": 44,
+    "late": 1,
+    "delivery_rate": 0.574,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "in_progress": 4,
+     "kept": 10,
+     "not_started": 1,
+     "unknown": 33
+    }
+   }
+  },
+  "cn/gov-li-keqiang-2": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "co/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "cr/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "cu/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "cv/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "cy/state": {
+   "international": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.938,
+    "published": false,
+    "statuses": {
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.646,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "kept": 8,
+     "stalled": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "cy/gov-christodoulides": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 3,
+    "late": 2,
+    "delivery_rate": 0.864,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "kept": 10,
+     "unknown": 2
+    }
+   }
+  },
+  "cz/state": {
+   "international": {
+    "tracked": 7,
+    "testable": 7,
+    "specificity": 1.0,
+    "scorable": 6,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.958,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 6
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "in_progress": 2,
+     "kept": 9,
+     "unknown": 1
+    }
+   }
+  },
+  "cz/gov-sobotka": {
+   "trust": {
+    "tracked": 26,
+    "testable": 26,
+    "specificity": 1.0,
+    "scorable": 26,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.673,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 5,
+     "kept": 15,
+     "renounced": 1,
+     "stalled": 3
+    }
+   }
+  },
+  "cz/gov-babis-1": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "compromise": 2,
+     "kept": 8,
+     "unknown": 1
+    }
+   }
+  },
+  "cz/gov-babis-2": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.562,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "compromise": 2,
+     "kept": 8
+    }
+   }
+  },
+  "cz/gov-fiala": {
+   "trust": {
+    "tracked": 30,
+    "testable": 30,
+    "specificity": 1.0,
+    "scorable": 27,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.546,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 5,
+     "compromise": 8,
+     "in_progress": 1,
+     "kept": 11,
+     "renounced": 2,
+     "unknown": 2
+    }
+   }
+  },
+  "cz/person-petr-pavel": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.781,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 3,
+     "kept": 11
+    }
+   }
+  },
+  "cz/gov-babis-3": {
+   "trust": {
+    "tracked": 64,
+    "testable": 64,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 47,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.786,
+    "published": true,
+    "statuses": {
+     "compromise": 4,
+     "in_progress": 41,
+     "kept": 9,
+     "not_started": 3,
+     "stalled": 4
+    }
+   }
+  },
+  "de/state": {
+   "international": {
+    "tracked": 8,
+    "testable": 8,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 7
+    }
+   },
+   "trust": {
+    "tracked": 18,
+    "testable": 18,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.75,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 10,
+     "unknown": 2
+    }
+   }
+  },
+  "de/sub-bavaria": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.604,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 3,
+     "kept": 6,
+     "renounced": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "de/gov-scholz": {
+   "trust": {
+    "tracked": 97,
+    "testable": 97,
+    "specificity": 1.0,
+    "scorable": 87,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 7,
+    "late": 5,
+    "delivery_rate": 0.905,
+    "published": true,
+    "statuses": {
+     "blocked": 3,
+     "broken": 1,
+     "compromise": 12,
+     "kept": 74,
+     "unknown": 7
+    }
+   }
+  },
+  "de/gov-merz": {
+   "trust": {
+    "tracked": 22,
+    "testable": 22,
+    "specificity": 1.0,
+    "scorable": 18,
+    "pending": 3,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.944,
+    "published": true,
+    "statuses": {
+     "compromise": 2,
+     "in_progress": 3,
+     "kept": 16
+    }
+   }
+  },
+  "dj/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "dk/state": {
+   "international": {
+    "tracked": 7,
+    "testable": 7,
+    "specificity": 1.0,
+    "scorable": 6,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 6
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.818,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 9,
+     "unknown": 1
+    }
+   }
+  },
+  "dk/gov-frederiksen-3": {
+   "trust": {
+    "tracked": 69,
+    "testable": 69,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 41,
+    "unreviewed": 15,
+    "self_reported": 14,
+    "late": 0,
+    "delivery_rate": 0.731,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 43,
+     "kept": 9,
+     "not_started": 1
+    }
+   }
+  },
+  "dm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "do/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "dz/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ec/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ee/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.727,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 1,
+     "kept": 8,
+     "stalled": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "ee/gov-michal": {
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 9,
+    "delivery_rate": 0.712,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 1,
+     "kept": 11
+    }
+   }
+  },
+  "eg/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.583,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 2
+    }
+   }
+  },
+  "eg/gov-mahlab-2": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "eg/gov-ismail": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "eg/gov-madbouly-1": {
+   "trust": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "er/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "es/state": {
+   "international": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.917,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 3
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.479,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "in_progress": 2,
+     "kept": 6
+    }
+   }
+  },
+  "es/gov-sanchez-3": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "in_progress": 1,
+     "kept": 13
+    }
+   }
+  },
+  "et/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "fi/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 3,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": 0.8,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 8,
+     "unknown": 4
+    }
+   }
+  },
+  "fi/gov-orpo": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 3,
+    "unreviewed": 2,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.95,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 9,
+     "not_started": 1
+    }
+   }
+  },
+  "fj/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "fm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "fr/state": {
+   "international": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.25,
+    "published": true,
+    "statuses": {
+     "broken": 9,
+     "in_progress": 2,
+     "kept": 3,
+     "unknown": 2
+    }
+   }
+  },
+  "fr/person-francois-hollande": {
+   "trust": {
+    "tracked": 65,
+    "testable": 65,
+    "specificity": 1.0,
+    "scorable": 62,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 8,
+    "delivery_rate": 0.565,
+    "published": true,
+    "statuses": {
+     "blocked": 2,
+     "broken": 10,
+     "compromise": 26,
+     "kept": 24,
+     "renounced": 1,
+     "stalled": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "fr/sub-ile-de-france": {
+   "trust": {
+    "tracked": 22,
+    "testable": 22,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 0,
+    "unreviewed": 15,
+    "self_reported": 6,
+    "late": 1,
+    "delivery_rate": 0.55,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "compromise": 2,
+     "kept": 2,
+     "unknown": 2
+    }
+   }
+  },
+  "fr/person-emmanuel-macron": {
+   "trust": {
+    "tracked": 42,
+    "testable": 42,
+    "specificity": 1.0,
+    "scorable": 35,
+    "pending": 4,
+    "unreviewed": 3,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.657,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "compromise": 14,
+     "in_progress": 2,
+     "kept": 16,
+     "not_started": 1,
+     "stalled": 1
+    }
+   }
+  },
+  "fr/gov-borne": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 9,
+     "unknown": 3
+    }
+   }
+  },
+  "fr/party-ensemble": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 5,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.636,
+    "published": true,
+    "statuses": {
+     "compromise": 7,
+     "in_progress": 3,
+     "kept": 4,
+     "not_started": 1,
+     "stalled": 1
+    }
+   }
+  },
+  "fr/gov-lecornu-2": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.6,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 2,
+     "kept": 5,
+     "unknown": 1
+    }
+   }
+  },
+  "ga/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "gb/state": {
+   "international": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 8,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 8
+    }
+   },
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.917,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 11
+    }
+   }
+  },
+  "gb/party-labour": {
+   "trust": {
+    "tracked": 159,
+    "testable": 159,
+    "specificity": 1.0,
+    "scorable": 57,
+    "pending": 54,
+    "unreviewed": 48,
+    "self_reported": 47,
+    "late": 0,
+    "delivery_rate": 0.895,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 6,
+     "in_progress": 50,
+     "kept": 48,
+     "not_started": 3,
+     "stalled": 1
+    }
+   }
+  },
+  "gb/gov-starmer": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.35,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 3,
+     "renounced": 2
+    }
+   }
+  },
+  "gb/gov-burnham": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 3,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "not_started": 2
+    }
+   }
+  },
+  "gd/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ge/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "gh/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "gm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "gn/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "gq/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "gr/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": true,
+    "statuses": {
+     "broken": 7,
+     "in_progress": 1,
+     "kept": 7,
+     "unknown": 1
+    }
+   }
+  },
+  "gr/gov-mitsotakis-2": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.8,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 2,
+     "kept": 7
+    }
+   }
+  },
+  "gt/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "gw/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "gy/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "hn/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "hr/state": {
+   "international": {
+    "tracked": 6,
+    "testable": 6,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.95,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 5
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.646,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 1,
+     "kept": 8,
+     "stalled": 1
+    }
+   }
+  },
+  "hr/gov-plenkovic-3": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.932,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "kept": 10
+    }
+   }
+  },
+  "ht/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "hu/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.938,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.775,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 8,
+     "unknown": 2
+    }
+   }
+  },
+  "hu/gov-magyar": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.812,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 2,
+     "kept": 9,
+     "unknown": 4
+    }
+   }
+  },
+  "id/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2,
+     "unknown": 1
+    }
+   }
+  },
+  "id/person-joko-widodo": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "id/gov-widodo-1": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "id/gov-widodo-2": {
+   "trust": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "kept": 1
+    }
+   }
+  },
+  "id/gov-prabowo": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "ie/state": {
+   "international": {
+    "tracked": 7,
+    "testable": 7,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 7
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.846,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 1,
+     "kept": 11,
+     "unknown": 2
+    }
+   }
+  },
+  "ie/gov-martin-1": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 6,
+    "delivery_rate": 0.857,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "kept": 13,
+     "unknown": 1
+    }
+   }
+  },
+  "ie/gov-harris": {
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.768,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "kept": 11,
+     "unknown": 3
+    }
+   }
+  },
+  "ie/gov-martin-2": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 3,
+    "delivery_rate": 0.95,
+    "published": true,
+    "statuses": {
+     "kept": 15
+    }
+   }
+  },
+  "il/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "in/state": {
+   "international": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 6,
+    "self_reported": 7,
+    "late": 2,
+    "delivery_rate": 0.929,
+    "published": false,
+    "statuses": {
+     "kept": 7,
+     "unknown": 2
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 6,
+    "self_reported": 7,
+    "late": 2,
+    "delivery_rate": 0.929,
+    "published": false,
+    "statuses": {
+     "kept": 7,
+     "unknown": 2
+    }
+   }
+  },
+  "in/gov-modi-1": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.058,
+    "published": true,
+    "statuses": {
+     "broken": 12,
+     "kept": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "in/gov-modi-2": {
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 4,
+    "late": 2,
+    "delivery_rate": 0.375,
+    "published": true,
+    "statuses": {
+     "broken": 7,
+     "kept": 5,
+     "unknown": 4
+    }
+   }
+  },
+  "in/gov-modi-3": {
+   "trust": {
+    "tracked": 193,
+    "testable": 193,
+    "specificity": 1.0,
+    "scorable": 39,
+    "pending": 26,
+    "unreviewed": 118,
+    "self_reported": 124,
+    "late": 0,
+    "delivery_rate": 0.872,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "in_progress": 20,
+     "kept": 34,
+     "not_started": 4,
+     "stalled": 2,
+     "unknown": 10
+    }
+   }
+  },
+  "int/org-who": {
+   "trust": {
+    "tracked": 23,
+    "testable": 23,
+    "specificity": 1.0,
+    "scorable": 19,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 1,
+    "delivery_rate": 0.25,
+    "published": true,
+    "statuses": {
+     "broken": 14,
+     "in_progress": 1,
+     "kept": 5,
+     "unknown": 3
+    }
+   }
+  },
+  "int/org-fao": {
+   "trust": {
+    "tracked": 55,
+    "testable": 55,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 0,
+    "unreviewed": 5,
+    "self_reported": 36,
+    "late": 0,
+    "delivery_rate": 0.067,
+    "published": true,
+    "statuses": {
+     "broken": 14,
+     "kept": 1,
+     "unknown": 35
+    }
+   }
+  },
+  "int/org-nato": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 4,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 2,
+    "delivery_rate": 0.773,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 9,
+     "stalled": 2,
+     "unknown": 1
+    }
+   }
+  },
+  "int/org-eu": {
+   "international": {
+    "tracked": 7,
+    "testable": 7,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.938,
+    "published": false,
+    "statuses": {
+     "in_progress": 2,
+     "kept": 4,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 21,
+    "testable": 21,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 4,
+    "unreviewed": 0,
+    "self_reported": 6,
+    "late": 1,
+    "delivery_rate": 0.288,
+    "published": true,
+    "statuses": {
+     "broken": 9,
+     "in_progress": 4,
+     "kept": 4,
+     "unknown": 4
+    }
+   }
+  },
+  "int/org-ilo": {
+   "trust": {
+    "tracked": 58,
+    "testable": 58,
+    "specificity": 1.0,
+    "scorable": 21,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 36,
+    "late": 1,
+    "delivery_rate": 0.036,
+    "published": true,
+    "statuses": {
+     "broken": 20,
+     "kept": 1,
+     "unknown": 36
+    }
+   }
+  },
+  "int/org-imf": {
+   "trust": {
+    "tracked": 34,
+    "testable": 34,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 1,
+    "unreviewed": 17,
+    "self_reported": 9,
+    "late": 1,
+    "delivery_rate": 0.694,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "compromise": 1,
+     "kept": 6,
+     "stalled": 1,
+     "unknown": 7
+    }
+   }
+  },
+  "int/org-global-fund": {
+   "trust": {
+    "tracked": 24,
+    "testable": 24,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 12,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": true,
+    "statuses": {
+     "broken": 10,
+     "in_progress": 1,
+     "unknown": 13
+    }
+   }
+  },
+  "int/org-gavi": {
+   "trust": {
+    "tracked": 37,
+    "testable": 37,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 5,
+    "unreviewed": 0,
+    "self_reported": 17,
+    "late": 0,
+    "delivery_rate": 0.133,
+    "published": true,
+    "statuses": {
+     "broken": 13,
+     "in_progress": 4,
+     "kept": 2,
+     "not_started": 1,
+     "unknown": 17
+    }
+   }
+  },
+  "int/org-world-bank": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 2,
+    "unreviewed": 1,
+    "self_reported": 10,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 1,
+     "stalled": 1,
+     "unknown": 10
+    }
+   }
+  },
+  "int/org-unhcr": {
+   "trust": {
+    "tracked": 30,
+    "testable": 30,
+    "specificity": 1.0,
+    "scorable": 8,
+    "pending": 0,
+    "unreviewed": 17,
+    "self_reported": 6,
+    "late": 0,
+    "delivery_rate": 0.125,
+    "published": false,
+    "statuses": {
+     "broken": 6,
+     "kept": 1,
+     "renounced": 1,
+     "unknown": 5
+    }
+   }
+  },
+  "int/org-un": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 3,
+    "unreviewed": 13,
+    "self_reported": 15,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "blocked": 1,
+     "broken": 2,
+     "in_progress": 3,
+     "kept": 1,
+     "unknown": 5
+    }
+   }
+  },
+  "int/org-unicef": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 0,
+    "unreviewed": 4,
+    "self_reported": 11,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 9,
+     "unknown": 12
+    }
+   }
+  },
+  "int/org-wfp": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 11,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": true,
+    "statuses": {
+     "broken": 10,
+     "unknown": 12
+    }
+   }
+  },
+  "iq/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "is/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.7,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 8,
+    "testable": 8,
+    "specificity": 1.0,
+    "scorable": 8,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.688,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "kept": 6
+    }
+   }
+  },
+  "is/gov-gunnlaugsson": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "it/state": {
+   "international": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.917,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 3
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.562,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "in_progress": 2,
+     "kept": 7,
+     "unknown": 1
+    }
+   }
+  },
+  "it/gov-meloni": {
+   "trust": {
+    "tracked": 24,
+    "testable": 24,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 6,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.812,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 1,
+     "compromise": 4,
+     "in_progress": 4,
+     "kept": 11,
+     "stalled": 2
+    }
+   }
+  },
+  "jm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "jo/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "jp/state": {
+   "international": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 8,
+     "renounced": 1,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 8,
+     "renounced": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "ke/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "kg/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "kh/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ki/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "km/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "kn/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "kp/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "kr/state": {
+   "international": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 3,
+    "unreviewed": 2,
+    "self_reported": 2,
+    "late": 3,
+    "delivery_rate": 0.806,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 3,
+     "kept": 8
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 3,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 3,
+    "delivery_rate": 0.725,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 3,
+     "kept": 8,
+     "renounced": 1
+    }
+   }
+  },
+  "kr/gov-lee-myung-bak": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "kr/gov-moon": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 1
+    }
+   }
+  },
+  "kr/gov-yoon": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "renounced": 1
+    }
+   }
+  },
+  "kw/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "kz/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "la/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "lb/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "lc/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "li/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "lk/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "lr/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ls/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "lt/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.65,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 6,
+     "unknown": 4
+    }
+   }
+  },
+  "lt/gov-sinkevicius": {
+   "trust": {
+    "tracked": 122,
+    "testable": 122,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 26,
+    "unreviewed": 82,
+    "self_reported": 19,
+    "late": 0,
+    "delivery_rate": 0.385,
+    "published": true,
+    "statuses": {
+     "in_progress": 30,
+     "kept": 5,
+     "not_started": 4,
+     "unknown": 1
+    }
+   }
+  },
+  "lu/state": {
+   "international": {
+    "tracked": 8,
+    "testable": 8,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.929,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 7
+    }
+   },
+   "trust": {
+    "tracked": 18,
+    "testable": 18,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 2,
+    "delivery_rate": 0.885,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 2,
+     "kept": 12,
+     "unknown": 3
+    }
+   }
+  },
+  "lu/gov-frieden": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 8,
+    "pending": 2,
+    "unreviewed": 2,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.844,
+    "published": false,
+    "statuses": {
+     "compromise": 2,
+     "in_progress": 1,
+     "kept": 6,
+     "stalled": 1
+    }
+   }
+  },
+  "lv/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.636,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 2,
+     "kept": 7,
+     "unknown": 2
+    }
+   }
+  },
+  "lv/gov-silina": {
+   "trust": {
+    "tracked": 24,
+    "testable": 24,
+    "specificity": 1.0,
+    "scorable": 18,
+    "pending": 0,
+    "unreviewed": 6,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.764,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 14
+    }
+   }
+  },
+  "lv/gov-kulbergs-2": {
+   "trust": {
+    "tracked": 36,
+    "testable": 36,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 17,
+    "unreviewed": 18,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 6,
+     "not_started": 11,
+     "renounced": 1
+    }
+   }
+  },
+  "ma/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "mc/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "md/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "me/state": {
+   "international": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 3,
+    "delivery_rate": 0.477,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "in_progress": 1,
+     "kept": 6
+    }
+   },
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 3,
+    "delivery_rate": 0.477,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "in_progress": 1,
+     "kept": 6
+    }
+   }
+  },
+  "mg/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mh/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mk/state": {
+   "international": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 3,
+    "late": 3,
+    "delivery_rate": 0.806,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 8,
+     "unknown": 3
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 3,
+    "late": 3,
+    "delivery_rate": 0.806,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 8,
+     "unknown": 3
+    }
+   }
+  },
+  "ml/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "mn/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "mr/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mt/state": {
+   "international": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 3
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.636,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "kept": 7,
+     "stalled": 1,
+     "unknown": 2
+    }
+   }
+  },
+  "mt/party-labour": {
+   "trust": {
+    "tracked": 27,
+    "testable": 27,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 10,
+    "unreviewed": 4,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": 0.923,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 7,
+     "kept": 12,
+     "not_started": 3
+    }
+   }
+  },
+  "mt/gov-abela-2": {
+   "trust": {
+    "tracked": 19,
+    "testable": 19,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 1,
+    "unreviewed": 5,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.923,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 12
+    }
+   }
+  },
+  "mt/gov-abela-3": {
+   "trust": {
+    "tracked": 101,
+    "testable": 101,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 13,
+    "unreviewed": 84,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "in_progress": 7,
+     "kept": 1,
+     "not_started": 8,
+     "unknown": 1
+    }
+   }
+  },
+  "mu/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mv/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mw/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "mx/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "my/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "mz/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "na/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ne/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ng/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ni/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "nl/state": {
+   "international": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.857,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 6,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.917,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 2,
+     "kept": 11,
+     "unknown": 3
+    }
+   }
+  },
+  "nl/gov-schoof": {
+   "trust": {
+    "tracked": 18,
+    "testable": 18,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 0,
+    "unreviewed": 14,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 2,
+     "renounced": 1
+    }
+   }
+  },
+  "nl/gov-jetten": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 12,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.731,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 12,
+     "kept": 9,
+     "renounced": 1,
+     "stalled": 2
+    }
+   }
+  },
+  "no/state": {
+   "international": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 9,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.896,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 11,
+     "unknown": 1
+    }
+   }
+  },
+  "no/gov-solberg": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "compromise": 1
+    }
+   }
+  },
+  "np/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "nr/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "nu/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "nz/state": {
+   "international": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 7,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 7,
+     "unknown": 1
+    }
+   }
+  },
+  "nz/gov-key": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "nz/gov-ardern": {
+   "trust": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 6,
+    "pending": 3,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 3,
+     "kept": 2
+    }
+   }
+  },
+  "nz/gov-luxon": {
+   "trust": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 9,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {}
+   }
+  },
+  "om/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "pa/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "pe/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "pg/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ph/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "pk/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "pl/state": {
+   "international": {
+    "tracked": 6,
+    "testable": 6,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 5
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 7,
+     "unknown": 1
+    }
+   }
+  },
+  "pl/party-pis": {
+   "trust": {
+    "tracked": 67,
+    "testable": 67,
+    "specificity": 1.0,
+    "scorable": 59,
+    "pending": 3,
+    "unreviewed": 3,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.521,
+    "published": true,
+    "statuses": {
+     "blocked": 2,
+     "broken": 16,
+     "compromise": 18,
+     "in_progress": 2,
+     "kept": 22,
+     "renounced": 3,
+     "stalled": 1
+    }
+   }
+  },
+  "pl/person-andrzej-duda": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "compromise": 1,
+     "kept": 5,
+     "unknown": 1
+    }
+   }
+  },
+  "pl/gov-szydlo": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 6,
+    "delivery_rate": 0.8,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "kept": 9
+    }
+   }
+  },
+  "pl/gov-morawiecki-1": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.95,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "kept": 9
+    }
+   }
+  },
+  "pl/gov-morawiecki-2": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.773,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 3,
+     "kept": 7
+    }
+   }
+  },
+  "pl/party-ko": {
+   "trust": {
+    "tracked": 41,
+    "testable": 41,
+    "specificity": 1.0,
+    "scorable": 36,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 10,
+    "delivery_rate": 0.236,
+    "published": true,
+    "statuses": {
+     "blocked": 4,
+     "broken": 21,
+     "compromise": 8,
+     "kept": 7
+    }
+   }
+  },
+  "pl/gov-tusk-3": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.806,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "compromise": 1,
+     "kept": 7,
+     "stalled": 1
+    }
+   }
+  },
+  "pl/person-karol-nawrocki": {
+   "trust": {
+    "tracked": 27,
+    "testable": 27,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 15,
+    "unreviewed": 3,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.444,
+    "published": false,
+    "statuses": {
+     "broken": 4,
+     "compromise": 1,
+     "in_progress": 5,
+     "kept": 4,
+     "not_started": 10
+    }
+   }
+  },
+  "ps/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "pt/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.688,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 3
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.479,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "in_progress": 2,
+     "kept": 6,
+     "unknown": 1
+    }
+   }
+  },
+  "pt/gov-montenegro-2": {
+   "trust": {
+    "tracked": 33,
+    "testable": 33,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 14,
+    "unreviewed": 2,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "in_progress": 14,
+     "kept": 16
+    }
+   }
+  },
+  "pw/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "py/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "qa/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ro/state": {
+   "international": {
+    "tracked": 6,
+    "testable": 6,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.95,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 5
+    }
+   },
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.705,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 2,
+     "kept": 8,
+     "unknown": 1
+    }
+   }
+  },
+  "ro/gov-bolojan": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.767,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 3,
+     "in_progress": 1,
+     "kept": 10
+    }
+   }
+  },
+  "ro/gov-niculescu": {
+   "trust": {
+    "tracked": 122,
+    "testable": 122,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 57,
+    "unreviewed": 54,
+    "self_reported": 25,
+    "late": 0,
+    "delivery_rate": 0.25,
+    "published": false,
+    "statuses": {
+     "compromise": 2,
+     "in_progress": 4,
+     "not_started": 55,
+     "unknown": 7
+    }
+   }
+  },
+  "rs/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ru/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "rw/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sa/gov-salman": {
+   "trust": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 5,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "in_progress": 5
+    }
+   }
+  },
+  "sa/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "sb/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sc/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sd/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "se/state": {
+   "international": {
+    "tracked": 8,
+    "testable": 8,
+    "specificity": 1.0,
+    "scorable": 6,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 6,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.833,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 1,
+     "kept": 10,
+     "stalled": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "se/gov-kristersson-1": {
+   "trust": {
+    "tracked": 49,
+    "testable": 49,
+    "specificity": 1.0,
+    "scorable": 46,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.821,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "compromise": 4,
+     "kept": 36
+    }
+   }
+  },
+  "se/gov-kristersson-2": {
+   "trust": {
+    "tracked": 34,
+    "testable": 34,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 17,
+    "unreviewed": 17,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "not_started": 17
+    }
+   }
+  },
+  "sg/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "si/state": {
+   "international": {
+    "tracked": 6,
+    "testable": 6,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.646,
+    "published": true,
+    "statuses": {
+     "broken": 4,
+     "in_progress": 2,
+     "kept": 8,
+     "unknown": 2
+    }
+   }
+  },
+  "si/gov-golob": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 2,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.729,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 1,
+     "compromise": 4,
+     "kept": 7
+    }
+   }
+  },
+  "si/gov-jansa-4": {
+   "trust": {
+    "tracked": 41,
+    "testable": 41,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 20,
+    "unreviewed": 7,
+    "self_reported": 9,
+    "late": 0,
+    "delivery_rate": 0.792,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 14,
+     "kept": 9,
+     "not_started": 5,
+     "stalled": 3,
+     "unknown": 2
+    }
+   }
+  },
+  "sk/state": {
+   "international": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 4,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.938,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 4
+    }
+   },
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.675,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "in_progress": 2,
+     "kept": 7,
+     "unknown": 3
+    }
+   }
+  },
+  "sk/gov-fico-4": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 8,
+    "unreviewed": 4,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.769,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 2,
+     "in_progress": 6,
+     "kept": 9,
+     "stalled": 2
+    }
+   }
+  },
+  "sl/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sm/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "sn/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "so/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sr/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ss/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "st/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "sv/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "sy/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "sz/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "td/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "tg/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "th/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "tj/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "tl/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "tm/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.375,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "tn/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "to/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "tr/state": {
+   "international": {
+    "tracked": 8,
+    "testable": 8,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.929,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "kept": 7
+    }
+   },
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 1,
+     "kept": 8,
+     "unknown": 2
+    }
+   }
+  },
+  "tt/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "tv/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "tz/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "ua/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "ug/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "us/sub-hawaii": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 2,
+    "unreviewed": 3,
+    "self_reported": 5,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 2,
+     "kept": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "us/sub-south-carolina": {
+   "trust": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "unknown": 3
+    }
+   }
+  },
+  "us/state": {
+   "international": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.525,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 5,
+     "renounced": 2,
+     "unknown": 1
+    }
+   },
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.525,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 1,
+     "in_progress": 1,
+     "kept": 5,
+     "renounced": 2,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-connecticut": {
+   "trust": {
+    "tracked": 50,
+    "testable": 50,
+    "specificity": 1.0,
+    "scorable": 26,
+    "pending": 4,
+    "unreviewed": 14,
+    "self_reported": 15,
+    "late": 2,
+    "delivery_rate": 0.654,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 3,
+     "compromise": 5,
+     "in_progress": 4,
+     "kept": 15,
+     "renounced": 3,
+     "unknown": 5
+    }
+   }
+  },
+  "us/sub-florida": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.95,
+    "published": true,
+    "statuses": {
+     "compromise": 1,
+     "kept": 9
+    }
+   }
+  },
+  "us/sub-washington": {
+   "trust": {
+    "tracked": 21,
+    "testable": 21,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 7,
+    "late": 2,
+    "delivery_rate": 0.607,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "kept": 9,
+     "unknown": 7
+    }
+   }
+  },
+  "us/sub-maine": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 1,
+    "unreviewed": 4,
+    "self_reported": 7,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "stalled": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "us/sub-pennsylvania": {
+   "trust": {
+    "tracked": 45,
+    "testable": 45,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 1,
+    "unreviewed": 7,
+    "self_reported": 22,
+    "late": 1,
+    "delivery_rate": 0.712,
+    "published": true,
+    "statuses": {
+     "blocked": 4,
+     "broken": 2,
+     "compromise": 3,
+     "kept": 8,
+     "stalled": 1,
+     "unknown": 20
+    }
+   }
+  },
+  "us/sub-montana": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "us/sub-texas": {
+   "trust": {
+    "tracked": 10,
+    "testable": 10,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": true,
+    "statuses": {
+     "kept": 10
+    }
+   }
+  },
+  "us/sub-california": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 0,
+    "unreviewed": 4,
+    "self_reported": 6,
+    "late": 0,
+    "delivery_rate": 0.7,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "kept": 7,
+     "unknown": 2
+    }
+   }
+  },
+  "us/sub-illinois": {
+   "trust": {
+    "tracked": 26,
+    "testable": 26,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 5,
+    "unreviewed": 5,
+    "self_reported": 4,
+    "late": 1,
+    "delivery_rate": 0.775,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 2,
+     "in_progress": 3,
+     "kept": 8,
+     "stalled": 2,
+     "unknown": 5
+    }
+   }
+  },
+  "us/sub-minnesota": {
+   "trust": {
+    "tracked": 38,
+    "testable": 38,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 5,
+    "unreviewed": 7,
+    "self_reported": 8,
+    "late": 1,
+    "delivery_rate": 0.797,
+    "published": true,
+    "statuses": {
+     "blocked": 5,
+     "broken": 2,
+     "compromise": 2,
+     "in_progress": 2,
+     "kept": 12,
+     "stalled": 3,
+     "unknown": 5
+    }
+   }
+  },
+  "us/sub-north-carolina": {
+   "trust": {
+    "tracked": 46,
+    "testable": 46,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 15,
+    "unreviewed": 14,
+    "self_reported": 14,
+    "late": 0,
+    "delivery_rate": 0.542,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 12,
+     "kept": 6,
+     "not_started": 1,
+     "renounced": 2,
+     "stalled": 2,
+     "unknown": 4
+    }
+   }
+  },
+  "us/sub-north-dakota": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-new-jersey": {
+   "trust": {
+    "tracked": 21,
+    "testable": 21,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 9,
+    "unreviewed": 8,
+    "self_reported": 10,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2,
+     "in_progress": 7,
+     "stalled": 2,
+     "unknown": 2
+    }
+   }
+  },
+  "us/person-barack-obama": {
+   "trust": {
+    "tracked": 326,
+    "testable": 326,
+    "specificity": 1.0,
+    "scorable": 297,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 5,
+    "late": 3,
+    "delivery_rate": 0.491,
+    "published": true,
+    "statuses": {
+     "blocked": 22,
+     "broken": 26,
+     "compromise": 81,
+     "in_progress": 29,
+     "kept": 106,
+     "not_started": 43,
+     "renounced": 1,
+     "stalled": 11,
+     "unknown": 7
+    }
+   }
+  },
+  "us/sub-oregon": {
+   "trust": {
+    "tracked": 50,
+    "testable": 50,
+    "specificity": 1.0,
+    "scorable": 25,
+    "pending": 8,
+    "unreviewed": 11,
+    "self_reported": 15,
+    "late": 3,
+    "delivery_rate": 0.65,
+    "published": true,
+    "statuses": {
+     "broken": 5,
+     "compromise": 2,
+     "in_progress": 9,
+     "kept": 16,
+     "not_started": 1,
+     "unknown": 6
+    }
+   }
+  },
+  "us/sub-maryland": {
+   "trust": {
+    "tracked": 44,
+    "testable": 44,
+    "specificity": 1.0,
+    "scorable": 16,
+    "pending": 12,
+    "unreviewed": 12,
+    "self_reported": 11,
+    "late": 0,
+    "delivery_rate": 0.781,
+    "published": true,
+    "statuses": {
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 10,
+     "kept": 12,
+     "stalled": 2,
+     "unknown": 4
+    }
+   }
+  },
+  "us/sub-missouri": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-new-mexico": {
+   "trust": {
+    "tracked": 61,
+    "testable": 61,
+    "specificity": 1.0,
+    "scorable": 32,
+    "pending": 9,
+    "unreviewed": 9,
+    "self_reported": 9,
+    "late": 1,
+    "delivery_rate": 0.742,
+    "published": true,
+    "statuses": {
+     "blocked": 8,
+     "broken": 1,
+     "compromise": 12,
+     "in_progress": 8,
+     "kept": 18,
+     "not_started": 1,
+     "stalled": 1,
+     "unknown": 3
+    }
+   }
+  },
+  "us/sub-south-dakota": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-utah": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {}
+   }
+  },
+  "us/person-john-kasich": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.692,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 1,
+     "compromise": 6,
+     "kept": 6
+    }
+   }
+  },
+  "us/sub-kansas": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "renounced": 1
+    }
+   }
+  },
+  "us/person-robert-mcdonnell": {
+   "trust": {
+    "tracked": 37,
+    "testable": 37,
+    "specificity": 1.0,
+    "scorable": 37,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.52,
+    "published": true,
+    "statuses": {
+     "broken": 6,
+     "compromise": 5,
+     "in_progress": 3,
+     "kept": 17,
+     "not_started": 2,
+     "renounced": 4
+    }
+   }
+  },
+  "us/person-rick-perry": {
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 13,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.538,
+    "published": true,
+    "statuses": {
+     "blocked": 4,
+     "broken": 1,
+     "compromise": 6,
+     "in_progress": 1,
+     "kept": 4,
+     "not_started": 1
+    }
+   }
+  },
+  "us/person-scott-walker": {
+   "trust": {
+    "tracked": 66,
+    "testable": 66,
+    "specificity": 1.0,
+    "scorable": 63,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.595,
+    "published": true,
+    "statuses": {
+     "blocked": 3,
+     "broken": 11,
+     "compromise": 17,
+     "kept": 29,
+     "not_started": 3,
+     "renounced": 2,
+     "stalled": 1
+    }
+   }
+  },
+  "us/sub-west-virginia": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "renounced": 1
+    }
+   }
+  },
+  "us/sub-alaska": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-lincoln-chafee": {
+   "trust": {
+    "tracked": 19,
+    "testable": 19,
+    "specificity": 1.0,
+    "scorable": 17,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.544,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 6,
+     "compromise": 1,
+     "kept": 9,
+     "not_started": 1
+    }
+   }
+  },
+  "us/person-dannel-malloy": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "kept": 1
+    }
+   }
+  },
+  "us/person-nathan-deal": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.679,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 4,
+     "in_progress": 1,
+     "kept": 8
+    }
+   }
+  },
+  "us/person-bill-haslam": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.818,
+    "published": true,
+    "statuses": {
+     "compromise": 2,
+     "in_progress": 1,
+     "kept": 8
+    }
+   }
+  },
+  "us/person-john-kitzhaber": {
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.771,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "compromise": 3,
+     "in_progress": 1,
+     "kept": 8
+    }
+   }
+  },
+  "us/sub-massachusetts": {
+   "trust": {
+    "tracked": 18,
+    "testable": 18,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 3,
+    "unreviewed": 5,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.583,
+    "published": false,
+    "statuses": {
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 3,
+     "kept": 5,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-susana-martinez": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "compromise": 1
+    }
+   }
+  },
+  "us/sub-oklahoma": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/party-republican": {
+   "trust": {
+    "tracked": 21,
+    "testable": 21,
+    "specificity": 1.0,
+    "scorable": 14,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.571,
+    "published": true,
+    "statuses": {
+     "blocked": 6,
+     "broken": 5,
+     "compromise": 2,
+     "kept": 7,
+     "stalled": 1
+    }
+   }
+  },
+  "us/person-rick-scott": {
+   "trust": {
+    "tracked": 53,
+    "testable": 53,
+    "specificity": 1.0,
+    "scorable": 46,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.598,
+    "published": true,
+    "statuses": {
+     "blocked": 5,
+     "broken": 5,
+     "compromise": 11,
+     "kept": 22,
+     "not_started": 6,
+     "stalled": 2,
+     "unknown": 2
+    }
+   }
+  },
+  "us/person-pat-mccrory": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.562,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 2,
+     "compromise": 4,
+     "kept": 5,
+     "stalled": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-greg-abbott": {
+   "trust": {
+    "tracked": 11,
+    "testable": 11,
+    "specificity": 1.0,
+    "scorable": 11,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.773,
+    "published": true,
+    "statuses": {
+     "compromise": 5,
+     "kept": 6
+    }
+   }
+  },
+  "us/person-terry-mcauliffe": {
+   "trust": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.333,
+    "published": false,
+    "statuses": {
+     "compromise": 2,
+     "renounced": 1
+    }
+   }
+  },
+  "us/person-larry-hogan": {
+   "trust": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "compromise": 2,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-ohio": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "renounced": 1
+    }
+   }
+  },
+  "us/person-gina-raimondo": {
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.722,
+    "published": false,
+    "statuses": {
+     "compromise": 5,
+     "kept": 4,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-rhode-island": {
+   "trust": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 1,
+    "unreviewed": 3,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-virginia": {
+   "trust": {
+    "tracked": 25,
+    "testable": 25,
+    "specificity": 1.0,
+    "scorable": 15,
+    "pending": 5,
+    "unreviewed": 3,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.633,
+    "published": true,
+    "statuses": {
+     "blocked": 1,
+     "broken": 3,
+     "compromise": 1,
+     "in_progress": 6,
+     "kept": 9,
+     "renounced": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-michigan": {
+   "trust": {
+    "tracked": 22,
+    "testable": 22,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 2,
+    "unreviewed": 8,
+    "self_reported": 5,
+    "late": 1,
+    "delivery_rate": 0.607,
+    "published": false,
+    "statuses": {
+     "blocked": 3,
+     "broken": 2,
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 4,
+     "unknown": 2
+    }
+   }
+  },
+  "us/person-donald-trump": {
+   "trust": {
+    "tracked": 173,
+    "testable": 173,
+    "specificity": 1.0,
+    "scorable": 120,
+    "pending": 33,
+    "unreviewed": 4,
+    "self_reported": 4,
+    "late": 10,
+    "delivery_rate": 0.467,
+    "published": true,
+    "statuses": {
+     "blocked": 13,
+     "broken": 17,
+     "compromise": 41,
+     "in_progress": 23,
+     "kept": 38,
+     "no_power": 2,
+     "not_started": 21,
+     "renounced": 1,
+     "stalled": 12,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-vermont": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-roy-cooper": {
+   "trust": {
+    "tracked": 13,
+    "testable": 13,
+    "specificity": 1.0,
+    "scorable": 9,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.722,
+    "published": false,
+    "statuses": {
+     "blocked": 2,
+     "broken": 1,
+     "compromise": 3,
+     "kept": 5,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-new-york": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": true,
+    "statuses": {
+     "kept": 12,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-kate-brown": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "us/person-jared-polis": {
+   "trust": {
+    "tracked": 15,
+    "testable": 15,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 3,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 1,
+    "delivery_rate": 0.775,
+    "published": true,
+    "statuses": {
+     "broken": 1,
+     "compromise": 2,
+     "in_progress": 1,
+     "kept": 7,
+     "stalled": 2,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-phil-murphy": {
+   "trust": {
+    "tracked": 14,
+    "testable": 14,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.75,
+    "published": true,
+    "statuses": {
+     "broken": 2,
+     "compromise": 2,
+     "kept": 8,
+     "unknown": 2
+    }
+   }
+  },
+  "us/person-michelle-lujan-grisham": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 1,
+    "late": 0,
+    "delivery_rate": 0.667,
+    "published": false,
+    "statuses": {
+     "compromise": 2,
+     "kept": 1
+    }
+   }
+  },
+  "us/person-ralph-northam": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "compromise": 1,
+     "kept": 1
+    }
+   }
+  },
+  "us/person-ned-lamont": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.25,
+    "published": false,
+    "statuses": {
+     "compromise": 1,
+     "renounced": 1
+    }
+   }
+  },
+  "us/person-gretchen-whitmer": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 3,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.833,
+    "published": true,
+    "statuses": {
+     "compromise": 4,
+     "in_progress": 2,
+     "kept": 8,
+     "stalled": 1
+    }
+   }
+  },
+  "us/person-tim-walz": {
+   "trust": {
+    "tracked": 16,
+    "testable": 16,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 4,
+    "unreviewed": 4,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.786,
+    "published": false,
+    "statuses": {
+     "blocked": 1,
+     "compromise": 3,
+     "in_progress": 3,
+     "kept": 4,
+     "not_started": 1
+    }
+   }
+  },
+  "us/person-tony-evers": {
+   "trust": {
+    "tracked": 22,
+    "testable": 22,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 5,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.7,
+    "published": true,
+    "statuses": {
+     "blocked": 7,
+     "broken": 2,
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 7,
+     "not_started": 1,
+     "stalled": 2
+    }
+   }
+  },
+  "us/sub-wisconsin": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 4,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": 0.25,
+    "published": false,
+    "statuses": {
+     "blocked": 6,
+     "broken": 1,
+     "compromise": 1
+    }
+   }
+  },
+  "us/person-joe-biden": {
+   "trust": {
+    "tracked": 100,
+    "testable": 100,
+    "specificity": 1.0,
+    "scorable": 77,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 6,
+    "late": 0,
+    "delivery_rate": 0.565,
+    "published": true,
+    "statuses": {
+     "blocked": 16,
+     "broken": 17,
+     "compromise": 19,
+     "in_progress": 4,
+     "kept": 34,
+     "not_started": 3,
+     "unknown": 6
+    }
+   }
+  },
+  "us/sub-colorado": {
+   "trust": {
+    "tracked": 9,
+    "testable": 9,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 2,
+    "unreviewed": 4,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 2,
+     "kept": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "us/sub-nevada": {
+   "trust": {
+    "tracked": 3,
+    "testable": 3,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1,
+     "in_progress": 1
+    }
+   }
+  },
+  "us/sub-louisiana": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "in_progress": 1
+    }
+   }
+  },
+  "us/person-glenn-youngkin": {
+   "trust": {
+    "tracked": 19,
+    "testable": 19,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 0.625,
+    "published": true,
+    "statuses": {
+     "blocked": 4,
+     "broken": 1,
+     "compromise": 5,
+     "in_progress": 1,
+     "kept": 5,
+     "unknown": 2
+    }
+   }
+  },
+  "us/person-katie-hobbs": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 1,
+     "renounced": 1
+    }
+   }
+  },
+  "us/person-maura-healey": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 1,
+    "unreviewed": 2,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1,
+     "stalled": 1
+    }
+   }
+  },
+  "us/person-wes-moore": {
+   "trust": {
+    "tracked": 4,
+    "testable": 4,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 1,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2,
+     "stalled": 1
+    }
+   }
+  },
+  "us/person-tina-kotek": {
+   "trust": {
+    "tracked": 19,
+    "testable": 19,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 2,
+    "unreviewed": 6,
+    "self_reported": 3,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": true,
+    "statuses": {
+     "compromise": 2,
+     "in_progress": 1,
+     "kept": 8,
+     "not_started": 1,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-josh-shapiro": {
+   "trust": {
+    "tracked": 37,
+    "testable": 37,
+    "specificity": 1.0,
+    "scorable": 8,
+    "pending": 11,
+    "unreviewed": 12,
+    "self_reported": 6,
+    "late": 0,
+    "delivery_rate": 0.5,
+    "published": false,
+    "statuses": {
+     "blocked": 6,
+     "broken": 2,
+     "compromise": 4,
+     "in_progress": 2,
+     "kept": 2,
+     "not_started": 6,
+     "stalled": 3
+    }
+   }
+  },
+  "us/sub-arizona": {
+   "trust": {
+    "tracked": 23,
+    "testable": 23,
+    "specificity": 1.0,
+    "scorable": 10,
+    "pending": 7,
+    "unreviewed": 3,
+    "self_reported": 3,
+    "late": 0,
+    "delivery_rate": 0.9,
+    "published": true,
+    "statuses": {
+     "blocked": 3,
+     "compromise": 2,
+     "in_progress": 2,
+     "kept": 8,
+     "not_started": 1,
+     "stalled": 4
+    }
+   }
+  },
+  "us/sub-delaware": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 0,
+    "unreviewed": 2,
+    "self_reported": 2,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {}
+   }
+  },
+  "us/org-mbta": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "us/person-josh-stein": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 0,
+    "pending": 1,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": null,
+    "published": false,
+    "statuses": {
+     "in_progress": 1
+    }
+   }
+  },
+  "us/person-mikie-sherrill": {
+   "trust": {
+    "tracked": 12,
+    "testable": 12,
+    "specificity": 1.0,
+    "scorable": 3,
+    "pending": 3,
+    "unreviewed": 6,
+    "self_reported": 4,
+    "late": 0,
+    "delivery_rate": 0.833,
+    "published": false,
+    "statuses": {
+     "compromise": 1,
+     "in_progress": 2,
+     "kept": 2,
+     "stalled": 1
+    }
+   }
+  },
+  "us/gov-trump-2": {
+   "trust": {
+    "tracked": 17,
+    "testable": 17,
+    "specificity": 1.0,
+    "scorable": 12,
+    "pending": 3,
+    "unreviewed": 1,
+    "self_reported": 2,
+    "late": 3,
+    "delivery_rate": 0.771,
+    "published": true,
+    "statuses": {
+     "compromise": 4,
+     "in_progress": 3,
+     "kept": 8,
+     "unknown": 1
+    }
+   }
+  },
+  "us/person-abigail-spanberger": {
+   "trust": {
+    "tracked": 29,
+    "testable": 29,
+    "specificity": 1.0,
+    "scorable": 7,
+    "pending": 8,
+    "unreviewed": 14,
+    "self_reported": 7,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "in_progress": 7,
+     "kept": 7,
+     "stalled": 1
+    }
+   }
+  },
+  "uy/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "uz/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "va/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "vc/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ve/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 2,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "vn/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 2
+    }
+   }
+  },
+  "vu/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "ws/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "za/party-anc": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "za/gov-mbeki-1": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "za/gov-mbeki-2": {
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "za/gov-zuma-1": {
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 1,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.0,
+    "published": false,
+    "statuses": {
+     "broken": 1
+    }
+   }
+  },
+  "za/gov-zuma-2": {
+   "trust": {
+    "tracked": 5,
+    "testable": 5,
+    "specificity": 1.0,
+    "scorable": 5,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 0.2,
+    "published": false,
+    "statuses": {
+     "broken": 4,
+     "kept": 1
+    }
+   }
+  },
+  "za/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.875,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  },
+  "zm/state": {
+   "international": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   },
+   "trust": {
+    "tracked": 1,
+    "testable": 1,
+    "specificity": 1.0,
+    "scorable": 1,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 1,
+    "delivery_rate": 0.75,
+    "published": false,
+    "statuses": {
+     "kept": 1
+    }
+   }
+  },
+  "zw/state": {
+   "international": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   },
+   "trust": {
+    "tracked": 2,
+    "testable": 2,
+    "specificity": 1.0,
+    "scorable": 2,
+    "pending": 0,
+    "unreviewed": 0,
+    "self_reported": 0,
+    "late": 0,
+    "delivery_rate": 1.0,
+    "published": false,
+    "statuses": {
+     "kept": 2
+    }
+   }
+  }
+ }
+}
